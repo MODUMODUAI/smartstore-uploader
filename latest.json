@@ -1,12 +1,27 @@
 {
-  "version": "2026.12.01.11",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.11/MODUMODU-update.zip",
+  "version": "2026.12.01.16",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.16/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "6c3e16f8c254b044a961a6184564f81ccb464385eccd575b1b93c7329ce00d5a",
+  "sha256": "6cb43eec6fa44e101ad128e26d5f4e8dc891cd7abd33c33a1ca25002ed5bb416",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.01.16",
+      "title": "마스터 비밀번호를 PC마다 직접 정해요",
+      "items": [
+        "예전 마스터 비밀번호는 프로그램 안에 들어 있어 누구나 알 수 있었어요. 업데이트 뒤 처음 한 번, 예전 비밀번호를 넣으면 이 PC의 마스터 비밀번호를 새로 정해 주세요 칸이 나와요. 새 비밀번호를 두 번 넣고 정하고 들어가기를 누르면 다음부터는 그 비밀번호로 들어가요.",
+        "마스터 PC가 여러 대면 PC마다 한 번씩 정해요. 직원 비밀번호와는 다르게 정해야 해요."
+      ]
+    },
+    {
+      "version": "2026.12.01.16",
+      "title": "업데이트 창에 유명 기업가 명언이 나와요",
+      "items": [
+        "업데이트를 받는 동안 정주영·이병철·스티브 잡스·일론 머스크·제프 베이조스·워런 버핏 같은 기업가의 명언이 말한 사람 이름과 함께 나와요. 예전 응원 한마디도 그대로 섞여 나오고, 업데이트할 때마다 다른 글이에요."
+      ]
+    },
     {
       "version": "2026.12.01.11",
       "title": "네이버광고 '광고 계정' 탭 → '광고계정API', 글씨 크게·쉽게",
@@ -150,25 +165,11 @@
         "스마트스토어 판매자센터에서 발송지연 처리한 주문은 주문을 수집하면 모두모두에서도 발송지연 탭에 나와요 (발송기한이 아직 안 지났어도).",
         "주문 상세의 발송지연사유 칸에 마켓에서 고른 사유(상품 준비 중·고객 요청 등)가 보여요."
       ]
-    },
-    {
-      "version": "2026.11.29.6",
-      "title": "설치는 늘 C 드라이브에",
-      "items": [
-        "압축을 D·E 드라이브나 USB에 풀고 켜도, 처음 켤 때 C:\\모두모두AI 안으로 폴더째 복사한 뒤 그쪽 프로그램이 켜져요. 바탕화면 아이콘도 C 드라이브 쪽을 가리켜요."
-      ]
-    },
-    {
-      "version": "2026.11.29.6",
-      "title": "주문관리: 바꾸기설정 → 상품바꾸기 (링크만 넣으면 공급처 연결)",
-      "items": [
-        "주문을 체크하고 메뉴줄 상품바꾸기를 눌러 새 공급처 상품 링크를 붙여 넣으면, 그 사이트의 공급처(공급처 관리)를 스스로 찾아 연결해요.",
-        "같은 마켓 상품의 다음 주문도 새 링크로 공급처에서 주문하기를 해요. 원래 상품으로를 누르면 되돌려요. 상품관리의 상품은 그대로예요.",
-        "예전 글자 바꾸기설정은 상품바꾸기 창 아래 글자 바꾸기설정 버튼으로 열어요."
-      ]
     }
   ],
   "news_seen": [
+    "#669a78c7bd",
+    "#25cffa3247",
     "#0fc9feccf3",
     "#b2f48921c5",
     "#b53ff63d15",
@@ -445,6 +446,13 @@
   "alpha": {
     "delay_hours": 24,
     "versions": [
+      {
+        "version": "2026.12.01.16",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.16/MODUMODU-update.zip",
+        "sha256": "6cb43eec6fa44e101ad128e26d5f4e8dc891cd7abd33c33a1ca25002ed5bb416",
+        "published_at": 1796080708,
+        "ready_at": 1796167108
+      },
       {
         "version": "2026.12.01.11",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.11/MODUMODU-update.zip",

@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.01.31",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.31/MODUMODU-update.zip",
+  "version": "2026.12.01.37",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.37/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "3bd8ff3d5e257477266727ab2f8849822047d74c29b0264f7abbebf74686ebf4",
+  "sha256": "dfa4cd5607d4ee65f71ce912180fce7f3a3482f315e1b4ceac8c563a7685a960",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.01.37",
+      "title": "통계 월별 추이를 마켓별로 나눠 볼 수 있어요",
+      "items": [
+        "월별 추이(건수·금액·마진액) 왼쪽 위 마켓별을 누르면 막대가 마켓 색으로 나뉘어 쌓여요. 작년·재작년 막대도 같은 색으로 나뉘어 마켓마다 비교할 수 있어요. 전체를 누르면 예전처럼 봐요."
+      ]
+    },
     {
       "version": "2026.12.01.31",
       "title": "마스터·직원 PC는 '마스터 인증'을 자동으로 받아요",
@@ -157,17 +164,10 @@
         "테스트용·셀러용 알파: 위쪽 이번 주 소식에서 지난 주 담은 상품·보낸 상품·주문 수를 그 전 주와 비교하고 모모 한마디를 봐요. 새 소식이 오면 창이 한 번 열려요.",
         "마스터: 회원관리 주간 소식 보내기에서 시즌 상품을 자동으로 골라 주고, 붙여 넣은 마켓 공지는 AI로 다듬어 넣기. 보낸 지 한 달 지난 소식은 자동으로 지워져요."
       ]
-    },
-    {
-      "version": "2026.11.29.6",
-      "title": "주문관리 엑셀양식: '들어갈 주문 값' 이름을 쉬운 말로",
-      "items": [
-        "엑셀양식 수정 창의 들어갈 주문 값 목록이 [수령자]·[선택사항] 대신 받는 사람 이름·옵션처럼 쉬운 말로 보이고, 가나다순으로 정리됐어요.",
-        "모두모두에서 늘 빈칸이던 값(위메프·ESM 결제번호·추가메모 등)은 목록에서 뺐어요. 예전 양식에 이미 넣어 둔 값은 그대로 남고 엑셀도 똑같이 만들어져요."
-      ]
     }
   ],
   "news_seen": [
+    "#974837ad42",
     "#51b608b4d4",
     "#669a78c7bd",
     "#25cffa3247",
@@ -447,6 +447,13 @@
   "alpha": {
     "delay_hours": 24,
     "versions": [
+      {
+        "version": "2026.12.01.37",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.37/MODUMODU-update.zip",
+        "sha256": "dfa4cd5607d4ee65f71ce912180fce7f3a3482f315e1b4ceac8c563a7685a960",
+        "published_at": 1796103339,
+        "ready_at": 1796189739
+      },
       {
         "version": "2026.12.01.31",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.31/MODUMODU-update.zip",

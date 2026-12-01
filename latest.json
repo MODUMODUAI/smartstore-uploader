@@ -1,12 +1,27 @@
 {
-  "version": "2026.12.01.38",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.38/MODUMODU-update.zip",
+  "version": "2026.12.01.48",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.48/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "334696843e2e7532cab10cb1a9078233bb2f4932f219963304bf84efa10e1a56",
+  "sha256": "7c34fefe4a0255979434f652901a6483ddaceb0d2100bea972bf7c05cc93a91e",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.01.48",
+      "title": "티스토리에도 블로그 글을 올려요 (마스터)",
+      "items": [
+        "왼쪽 메뉴 마케팅 글쓰기 → 티스토리가 열려요. 스토어마다 티스토리 주소를 넣고, 열린 Chrome 창에서 카카오 계정으로 한 번 로그인하면 체크한 상품을 올리거나 매일 정한 시각에 최근 등록 상품을 자동으로 올려요. 도움말 → 블로그 발행."
+      ]
+    },
+    {
+      "version": "2026.12.01.48",
+      "title": "네이버 블로그 화면: 저장해도 화면이 그대로, 완전 자동은 스토어별로 한눈에",
+      "items": [
+        "마케팅 글쓰기 → 네이버 블로그에서 로그인 정보나 완전 자동을 저장해도 다른 화면으로 넘어가지 않고 블로그 화면에 그대로 있어요.",
+        "완전 자동 칸 위에 스토어(블로그)마다 켜짐/꺼짐·매일 시각·개수·간격·담당 PC·마지막 결과를 표로 함께 보여 줘요. 줄을 누르면 아래에서 그 스토어 설정을 바로 고칠 수 있어요."
+      ]
+    },
     {
       "version": "2026.12.01.38",
       "title": "상품관리에서 정상·품절만 따로 보기",
@@ -145,27 +160,10 @@
         "왼쪽 메뉴 통계를 누르면 오른쪽 화면 전체에 통계가 열려요. 창 닫기 없이 다른 메뉴를 누르면 그 화면으로 가요.",
         "통계 아래 하위 메뉴 통계 · 정산내역 · 미정산 · 송장자동으로 바로 가요 (예전 창 위쪽 탭과 내용·기능은 같아요)."
       ]
-    },
-    {
-      "version": "2026.11.30.9",
-      "title": "네이버광고: 광고관리 안으로 · 검색광고 계정 여러 개 · 통계 광고비 자동",
-      "items": [
-        "왼쪽 메뉴 네이버광고가 광고관리 아래 하위 메뉴로 들어갔어요.",
-        "스마트스토어가 여러 개면 네이버광고 > 광고 계정에서 검색광고 API 계정을 스토어마다 더 넣어요. 위쪽에서 계정을 골라 보거나 '모든 계정'으로 합쳐 봐요.",
-        "주문관리 통계를 열면 그 기간 네이버 검색광고비를 모든 계정에서 저절로 불러와 광고비 카드에 넣어요 (스토어별로 나눠 셈)."
-      ]
-    },
-    {
-      "version": "2026.11.30.9",
-      "title": "주문넣기: 설정은 주문넣기관리, 넣기는 신규주문",
-      "items": [
-        "신규주문에서 주문을 체크하고 주문넣기를 누르면, 공급처마다 주문넣기관리에 저장한 방법(이카운트·이메일·공급처 사이트)으로 넣어요. 창에는 설정 칸이 없어요.",
-        "방법이나 계정이 없는 공급처는 주문넣기관리에서 설정 단추로 바로 가요. 이카운트 Code·아이디·비밀번호·옵션명 리스트도 주문넣기관리 아래에 있어요.",
-        "공급처 칸이 빈 상품도 공급처 상품 링크 주소가 공급처 한 곳과 같으면, 주문을 가져올 때 그 공급처로 이어져요."
-      ]
     }
   ],
   "news_seen": [
+    "#fd6edbdb05",
     "#e9b403be13",
     "#974837ad42",
     "#51b608b4d4",
@@ -182,6 +180,7 @@
     "#fe4d494b9d",
     "#cd927091ff",
     "#04d8cccb16",
+    "#ffa8618a0f",
     "#114946710f",
     "#8ed256345a",
     "#7e6f3064a5",
@@ -448,6 +447,13 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.01.48",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.48/MODUMODU-update.zip",
+        "sha256": "7c34fefe4a0255979434f652901a6483ddaceb0d2100bea972bf7c05cc93a91e",
+        "published_at": 1796117629,
+        "ready_at": 1796204029
+      },
+      {
         "version": "2026.12.01.38",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.38/MODUMODU-update.zip",
         "sha256": "334696843e2e7532cab10cb1a9078233bb2f4932f219963304bf84efa10e1a56",
@@ -495,13 +501,6 @@
         "sha256": "7639dd016571bef143a295de017f7fd2a24e668293c219502b274e7f469ad996",
         "published_at": 1796029227,
         "ready_at": 1796115627
-      },
-      {
-        "version": "2026.11.30.18",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.11.30.18/MODUMODU-update.zip",
-        "sha256": "7a73fa6927ae4a44e1daef0e9ad85841677fde3a72f909ae18ee568648e3789c",
-        "published_at": 1796010842,
-        "ready_at": 1796097242
       }
     ]
   }

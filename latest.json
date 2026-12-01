@@ -1,14 +1,21 @@
 {
-  "version": "2026.12.01.37",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.37/MODUMODU-update.zip",
+  "version": "2026.12.01.38",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.38/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "dfa4cd5607d4ee65f71ce912180fce7f3a3482f315e1b4ceac8c563a7685a960",
+  "sha256": "334696843e2e7532cab10cb1a9078233bb2f4932f219963304bf84efa10e1a56",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
     {
-      "version": "2026.12.01.37",
+      "version": "2026.12.01.38",
+      "title": "상품관리에서 정상·품절만 따로 보기",
+      "items": [
+        "상품관리 위쪽 공급처 옆 상태 칸에서 정상만이나 품절만을 고르면 그 상품만 보여요. 상품표 '품절' 칸과 같은 기준이고, 상품검색·공급처 같은 다른 조건과 함께 걸려요."
+      ]
+    },
+    {
+      "version": "2026.12.01.38",
       "title": "통계 월별 추이를 마켓별로 나눠 볼 수 있어요",
       "items": [
         "월별 추이(건수·금액·마진액) 왼쪽 위 마켓별을 누르면 막대가 마켓 색으로 나뉘어 쌓여요. 작년·재작년 막대도 같은 색으로 나뉘어 마켓마다 비교할 수 있어요. 전체를 누르면 예전처럼 봐요."
@@ -156,17 +163,10 @@
         "방법이나 계정이 없는 공급처는 주문넣기관리에서 설정 단추로 바로 가요. 이카운트 Code·아이디·비밀번호·옵션명 리스트도 주문넣기관리 아래에 있어요.",
         "공급처 칸이 빈 상품도 공급처 상품 링크 주소가 공급처 한 곳과 같으면, 주문을 가져올 때 그 공급처로 이어져요."
       ]
-    },
-    {
-      "version": "2026.11.29.6",
-      "title": "이번 주 소식: 주간 성적표 · 시즌 상품 · 마켓 뉴스",
-      "items": [
-        "테스트용·셀러용 알파: 위쪽 이번 주 소식에서 지난 주 담은 상품·보낸 상품·주문 수를 그 전 주와 비교하고 모모 한마디를 봐요. 새 소식이 오면 창이 한 번 열려요.",
-        "마스터: 회원관리 주간 소식 보내기에서 시즌 상품을 자동으로 골라 주고, 붙여 넣은 마켓 공지는 AI로 다듬어 넣기. 보낸 지 한 달 지난 소식은 자동으로 지워져요."
-      ]
     }
   ],
   "news_seen": [
+    "#e9b403be13",
     "#974837ad42",
     "#51b608b4d4",
     "#669a78c7bd",
@@ -448,11 +448,11 @@
     "delay_hours": 24,
     "versions": [
       {
-        "version": "2026.12.01.37",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.37/MODUMODU-update.zip",
-        "sha256": "dfa4cd5607d4ee65f71ce912180fce7f3a3482f315e1b4ceac8c563a7685a960",
-        "published_at": 1796103339,
-        "ready_at": 1796189739
+        "version": "2026.12.01.38",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.38/MODUMODU-update.zip",
+        "sha256": "334696843e2e7532cab10cb1a9078233bb2f4932f219963304bf84efa10e1a56",
+        "published_at": 1796103614,
+        "ready_at": 1796190014
       },
       {
         "version": "2026.12.01.31",

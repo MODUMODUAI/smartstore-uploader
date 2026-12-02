@@ -1,12 +1,20 @@
 {
-  "version": "2026.12.02.20",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.02.20/MODUMODU-update.zip",
+  "version": "2026.12.02.37",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.02.37/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "fbe15515ea7cc25fa05b2d8b45185c0ed4e7c94cb07096febb435597640518c0",
+  "sha256": "42aa250ac5e414e6d9d6c6b967d15567feed022f59aa055cd295da95eb1741a9",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.02.37",
+      "title": "'캡처해서 보내 주세요' 창 대신 '오류 보내기'로 보내요",
+      "items": [
+        "예전에 '이 창을 캡처해서 보내 주세요' 경고 창이 뜨던 내용은 이제 창을 띄우지 않고 오류 기록에 남겨요. 그리고 프로그램이 오류 보내기를 자동으로 한 번 보내요 (같은 경고는 하루 한 번, 자동 보내기는 하루 3번까지). 자동으로 못 보냈을 때만 위쪽 오류 보내기를 눌러 주세요.",
+        "오류 보내기에 최근 7일 안에 만든 공급처 점검 파일(최대 3개, 비밀번호·키는 가림)도 함께 가요. 마스터는 오류관리나 회원관리 → 받은 오류에서 파일 이름을 눌러 봐요."
+      ]
+    },
     {
       "version": "2026.12.02.20",
       "title": "마스터상품에서 보낸 상품·안 보낸 상품 따로 보기",
@@ -149,16 +157,10 @@
       "items": [
         "'이 폴더에 바로 저장'으로 같은 이름 파일을 다시 만들 때, 먼저 만든 파일이 엑셀에 열려 있으면 영어 오류로 저장이 멈췄어요. 이제 이름 (2).xls처럼 새 이름으로 저장하고 알려 줘요."
       ]
-    },
-    {
-      "version": "2026.11.30.62",
-      "title": "작업 중 Chrome '비밀번호를 업데이트하시겠습니까?'가 안 떠요",
-      "items": [
-        "공급처·마켓·API 키처럼 저장해 두는 비밀번호 칸을 Chrome 이 로그인 칸으로 보지 않게 바꿨어요. 점으로 가려지는 것과 보기 버튼은 그대로예요."
-      ]
     }
   ],
   "news_seen": [
+    "#086ff21fde",
     "#11afa9299e",
     "#880f0bbbdb",
     "#0681ea1150",
@@ -448,6 +450,13 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.02.37",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.02.37/MODUMODU-update.zip",
+        "sha256": "42aa250ac5e414e6d9d6c6b967d15567feed022f59aa055cd295da95eb1741a9",
+        "published_at": 1796212991,
+        "ready_at": 1796299391
+      },
+      {
         "version": "2026.12.02.20",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.02.20/MODUMODU-update.zip",
         "sha256": "fbe15515ea7cc25fa05b2d8b45185c0ed4e7c94cb07096febb435597640518c0",
@@ -488,27 +497,6 @@
         "sha256": "03f1f6e8f57002183804b13ec8de0771e4091df3319ca4a1af2606a6a9e9d7a3",
         "published_at": 1796125273,
         "ready_at": 1796211673
-      },
-      {
-        "version": "2026.12.01.48",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.48/MODUMODU-update.zip",
-        "sha256": "7c34fefe4a0255979434f652901a6483ddaceb0d2100bea972bf7c05cc93a91e",
-        "published_at": 1796117629,
-        "ready_at": 1796204029
-      },
-      {
-        "version": "2026.12.01.38",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.38/MODUMODU-update.zip",
-        "sha256": "334696843e2e7532cab10cb1a9078233bb2f4932f219963304bf84efa10e1a56",
-        "published_at": 1796103614,
-        "ready_at": 1796190014
-      },
-      {
-        "version": "2026.12.01.31",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.01.31/MODUMODU-update.zip",
-        "sha256": "3bd8ff3d5e257477266727ab2f8849822047d74c29b0264f7abbebf74686ebf4",
-        "published_at": 1796098300,
-        "ready_at": 1796184700
       }
     ]
   }

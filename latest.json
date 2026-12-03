@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.03.18",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.03.18/MODUMODU-update.zip",
+  "version": "2026.12.03.23",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.03.23/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "730b175c16491d522f8f2225651fa3d2ba73a6f925c3bf2027368f51e2eb2055",
+  "sha256": "072235b368ea311487be94c0bb680e543cb0e475af8f347a6ef29fbe499bd081",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.03.23",
+      "title": "상품담기 상품 체크칸이 커졌어요",
+      "items": [
+        "상품담기 → 공급처 상품보기에서 상품 그림 왼쪽 위 체크칸이 커져서 누르기 쉬워요."
+      ]
+    },
     {
       "version": "2026.12.02.37",
       "title": "'캡처해서 보내 주세요' 창 대신 '오류 보내기'로 보내요",
@@ -150,16 +157,10 @@
         "주문관리 → 통합주문 첫 줄 쇼핑몰 칸 옆 주문종류에서 정상주문·반품·취소주문을 고르세요. 취소요청 주문은 취소주문에, 반품완료도 반품에 들어가요 (반품거부는 정상주문).",
         "수집 결과 검색과 검색하기는 수집하기 바로 옆(왼쪽)으로 옮겼어요."
       ]
-    },
-    {
-      "version": "2026.11.30.62",
-      "title": "같은 주문을 두 번 '엑셀 만들기' 해도 저장돼요",
-      "items": [
-        "'이 폴더에 바로 저장'으로 같은 이름 파일을 다시 만들 때, 먼저 만든 파일이 엑셀에 열려 있으면 영어 오류로 저장이 멈췄어요. 이제 이름 (2).xls처럼 새 이름으로 저장하고 알려 줘요."
-      ]
     }
   ],
   "news_seen": [
+    "#4005df84f3",
     "#086ff21fde",
     "#11afa9299e",
     "#880f0bbbdb",
@@ -449,6 +450,13 @@
   "alpha": {
     "delay_hours": 24,
     "versions": [
+      {
+        "version": "2026.12.03.23",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.03.23/MODUMODU-update.zip",
+        "sha256": "072235b368ea311487be94c0bb680e543cb0e475af8f347a6ef29fbe499bd081",
+        "published_at": 1796281722,
+        "ready_at": 1796368122
+      },
       {
         "version": "2026.12.03.18",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.03.18/MODUMODU-update.zip",

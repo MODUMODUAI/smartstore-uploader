@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.03.25",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.03.25/MODUMODU-update.zip",
+  "version": "2026.12.04.4",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.4/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "cf20adc573df6147433fc1947117e782cf4fbad682c9627f27485b1f640f064c",
+  "sha256": "5decbcfc51f285ecae619832689433b86cccee132f031249a459d61a6588d542",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.04.4",
+      "title": "공급처 분류 칸 높이를 끌어서 조절해요",
+      "items": [
+        "상품담기 → 공급처에서 위쪽 분류 칸과 아래 필터 줄 사이 가로줄 손잡이를 위아래로 끌면 분류 칸 높이가 바뀌어요. 이 PC에 기억하고, 손잡이를 두 번 누르면 처음 높이로 돌아가요."
+      ]
+    },
     {
       "version": "2026.12.03.23",
       "title": "상품담기 상품 체크칸이 커졌어요",
@@ -149,17 +156,10 @@
         "주문종류 칸에 반품 (4)처럼 지금 기간·쇼핑몰·검색어 기준 건수가 함께 보여요. '반품·취소'를 고르면 두 가지를 같이 봐요.",
         "옆의 반품·취소 엑셀을 누르면 반품·취소 주문만 골라 엑셀파일생성 창이 바로 열려요. 체크한 주문과 상관없이 보이는 반품·취소 전체가 들어가요."
       ]
-    },
-    {
-      "version": "2026.12.01.11",
-      "title": "통합주문에서 정상주문·반품·취소주문만 골라 볼 수 있어요",
-      "items": [
-        "주문관리 → 통합주문 첫 줄 쇼핑몰 칸 옆 주문종류에서 정상주문·반품·취소주문을 고르세요. 취소요청 주문은 취소주문에, 반품완료도 반품에 들어가요 (반품거부는 정상주문).",
-        "수집 결과 검색과 검색하기는 수집하기 바로 옆(왼쪽)으로 옮겼어요."
-      ]
     }
   ],
   "news_seen": [
+    "#5167e0970a",
     "#4005df84f3",
     "#086ff21fde",
     "#11afa9299e",
@@ -451,11 +451,20 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.04.4",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.4/MODUMODU-update.zip",
+        "sha256": "5decbcfc51f285ecae619832689433b86cccee132f031249a459d61a6588d542",
+        "published_at": 1796339157,
+        "ready_at": 1796425557
+      },
+      {
         "version": "2026.12.03.25",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.03.25/MODUMODU-update.zip",
         "sha256": "cf20adc573df6147433fc1947117e782cf4fbad682c9627f27485b1f640f064c",
         "published_at": 1796286888,
-        "ready_at": 1796373288
+        "ready_at": 1796373288,
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.03.25 오류 보고"
       },
       {
         "version": "2026.12.03.23",
@@ -505,13 +514,6 @@
         "sha256": "3eb65c4f756693ca103f2a082667b4d2e23561c84e02f872b4ae0f9a6d552638",
         "published_at": 1796212991,
         "ready_at": 1796299391
-      },
-      {
-        "version": "2026.12.02.20",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.02.20/MODUMODU-update.zip",
-        "sha256": "fbe15515ea7cc25fa05b2d8b45185c0ed4e7c94cb07096febb435597640518c0",
-        "published_at": 1796187483,
-        "ready_at": 1796273883
       }
     ]
   }

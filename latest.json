@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.04.20",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.20/MODUMODU-update.zip",
+  "version": "2026.12.04.23",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.23/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "69aeacaa7ba8a1c67c7390f4de4652d46090cf02532c7534714aa07b14282965",
+  "sha256": "ccc7849b450ec4807bffa48166b7b13c73f87ac873555bfd37dd5021e2a131f2",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.04.23",
+      "title": "마켓 상품 화면은 대기부터 보여요",
+      "items": [
+        "마켓 상품 화면 위쪽 버튼이 대기 → 오류 → 등록 순서로 바뀌었어요. 왼쪽에서 마켓을 열면 대기(아직 등록 안 한 상품)가 먼저 눌려 있어요. 다른 버튼을 누르면 그대로 바뀌고, 대기를 한 번 더 누르면 전체가 보여요."
+      ]
+    },
     {
       "version": "2026.12.04.20",
       "title": "마진율에서 배송비를 뺄지 고를 수 있어요",
@@ -146,17 +153,10 @@
         "네이버가 오늘출발로 받은 주문은 네이버 판매자센터에 정한 오늘출발 마감시간·휴무일로 네이버가 정한 발송기한을 그대로 보여 줘요.",
         "가격세트 배송속성을 오늘출발로 넣었는데 네이버 주문에 오늘출발 표시가 없는 상품은, 결제가 마감시각 전이면 그날 23:59, 마감 뒤면 다음 날이 발송예정일이에요. 마감시각(처음 15:00)과 쉬는 요일은 가격세트 창 → 배송속성 오늘출발을 고르면 바로 아래에서 판매자센터와 같게 맞춰 주세요."
       ]
-    },
-    {
-      "version": "2026.12.01.11",
-      "title": "엑셀 파일 이름 끝에 만든 시각이 붙어요",
-      "items": [
-        "주문관리 엑셀 만들기로 만든 파일 이름 끝에 만든 시각(시·분)이 붙어요. 예: 한빛_1653.xls. 그래서 같은 양식으로 여러 번 만들어도 이름이 겹치지 않아요.",
-        "저장 완료 창에서 파일 열기로 연 엑셀은, 다음 엑셀을 만들기 전에 닫아 달라고 알려 줘요."
-      ]
     }
   ],
   "news_seen": [
+    "#b4f05ad1c3",
     "#a1b7236ef1",
     "#43c463020a",
     "#5167e0970a",
@@ -450,6 +450,13 @@
   "alpha": {
     "delay_hours": 24,
     "versions": [
+      {
+        "version": "2026.12.04.23",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.23/MODUMODU-update.zip",
+        "sha256": "ccc7849b450ec4807bffa48166b7b13c73f87ac873555bfd37dd5021e2a131f2",
+        "published_at": 1796372978,
+        "ready_at": 1796459378
+      },
       {
         "version": "2026.12.04.20",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.20/MODUMODU-update.zip",

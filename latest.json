@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.04.4",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.4/MODUMODU-update.zip",
+  "version": "2026.12.04.16",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.16/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "5decbcfc51f285ecae619832689433b86cccee132f031249a459d61a6588d542",
+  "sha256": "68ee16318b2403dccdec153ee55bc090a791a31ef90225defe7d1fa32f5a2330",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.04.16",
+      "title": "설치·업데이트가 안 될 때 도움말이 생겼어요",
+      "items": [
+        "모두모두가 안 켜지거나 업데이트가 안 될 때 따라 할 방법을 모았어요. 많은 경우 Windows의 스마트 앱 컨트롤이 막은 거예요. 도움말 → 설치·업데이트 안 될 때."
+      ]
+    },
     {
       "version": "2026.12.04.4",
       "title": "공급처 분류 칸 높이를 끌어서 조절해요",
@@ -148,17 +155,10 @@
         "세 달 넘는 기간을 고르면 월별 추이(건수·금액·마진액) 막대 옆에 작년·재작년 같은 달 막대가 연한 색으로 함께 나와요. 오른쪽 위 색 표시로 몇 년인지 알 수 있어요.",
         "저장된 주문이 없는 해는 '자료 없음'으로 보여요. 그 해 기간을 골라 '이 기간 주문 불러오기'를 누르면 함께 보여요."
       ]
-    },
-    {
-      "version": "2026.12.01.11",
-      "title": "통합주문 주문종류에 건수가 보이고, 반품·취소만 엑셀로 바로 뽑아요",
-      "items": [
-        "주문종류 칸에 반품 (4)처럼 지금 기간·쇼핑몰·검색어 기준 건수가 함께 보여요. '반품·취소'를 고르면 두 가지를 같이 봐요.",
-        "옆의 반품·취소 엑셀을 누르면 반품·취소 주문만 골라 엑셀파일생성 창이 바로 열려요. 체크한 주문과 상관없이 보이는 반품·취소 전체가 들어가요."
-      ]
     }
   ],
   "news_seen": [
+    "#43c463020a",
     "#5167e0970a",
     "#4005df84f3",
     "#086ff21fde",
@@ -451,6 +451,13 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.04.16",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.16/MODUMODU-update.zip",
+        "sha256": "68ee16318b2403dccdec153ee55bc090a791a31ef90225defe7d1fa32f5a2330",
+        "published_at": 1796362223,
+        "ready_at": 1796448623
+      },
+      {
         "version": "2026.12.04.4",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.4/MODUMODU-update.zip",
         "sha256": "5decbcfc51f285ecae619832689433b86cccee132f031249a459d61a6588d542",
@@ -486,34 +493,6 @@
         "sha256": "f63b27a9208148d237e081b459e5d83031cc95d486ac10e095a3aa05100206dd",
         "published_at": 1796262933,
         "ready_at": 1796349333
-      },
-      {
-        "version": "2026.12.03.3",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.03.3/MODUMODU-update.zip",
-        "sha256": "c5b153ff87454197cc454f9ed8c1f9adcd497adcaee5d1fc931a228009b1b61b",
-        "published_at": 1796257503,
-        "ready_at": 1796343903
-      },
-      {
-        "version": "2026.12.03.2",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.03.2/MODUMODU-update.zip",
-        "sha256": "afa29840ac13199e6a228c387e6507d31d9331819dc2db3bc08127eaab443983",
-        "published_at": 1796256085,
-        "ready_at": 1796342485
-      },
-      {
-        "version": "2026.12.03.1",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.03.1/MODUMODU-update.zip",
-        "sha256": "6290197b62f58734a6fa5ab493410162bfe5733b719bff7aa6d2ff7ace008db2",
-        "published_at": 1796254306,
-        "ready_at": 1796340706
-      },
-      {
-        "version": "2026.12.02.37",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.02.37/MODUMODU-update.zip",
-        "sha256": "3eb65c4f756693ca103f2a082667b4d2e23561c84e02f872b4ae0f9a6d552638",
-        "published_at": 1796212991,
-        "ready_at": 1796299391
       }
     ]
   }

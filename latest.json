@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.04.28",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.28/MODUMODU-update.zip",
+  "version": "2026.12.07.1",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.07.1/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "47bb48c15fdf9cc7f3a0742667f36be906e857da9d3c78f0c374d765a3c18fff",
+  "sha256": "8cf1e1bfc40acc0996a5359371d3a4314cd25dfe3862c98b786ef0c62113c782",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.07.1",
+      "title": "여러 상품 카테고리를 상품명 전체 네이버 검색으로 찾아요",
+      "items": [
+        "상품을 2개 이상 체크하고 카테고리바꾸기를 누르면, 상품마다 상품명 전체로 네이버쇼핑을 검색해 가장 많이 쓰는 카테고리를 표로 보여 줘요. 바꿀 상품만 체크하고 초록 상품마다 찾은 카테고리로 저장을 누르세요. 후보는 칸을 눌러 다른 것으로 고를 수 있어요."
+      ]
+    },
     {
       "version": "2026.12.04.23",
       "title": "마켓 상품 화면은 대기부터 보여요",
@@ -145,17 +152,10 @@
         "광고관리 > 네이버광고의 광고 계정 탭 이름이 광고계정API로 바뀌었어요.",
         "글씨를 크게 하고, 위에 키 넣는 법 3단계를 붙였어요. 칸마다 무엇을 어디서 복사하는지 한 줄 안내가 있고, CUSTOMER_ID는 고객번호처럼 우리말을 함께 써요."
       ]
-    },
-    {
-      "version": "2026.12.01.11",
-      "title": "오늘출발 주문 발송예정일",
-      "items": [
-        "네이버가 오늘출발로 받은 주문은 네이버 판매자센터에 정한 오늘출발 마감시간·휴무일로 네이버가 정한 발송기한을 그대로 보여 줘요.",
-        "가격세트 배송속성을 오늘출발로 넣었는데 네이버 주문에 오늘출발 표시가 없는 상품은, 결제가 마감시각 전이면 그날 23:59, 마감 뒤면 다음 날이 발송예정일이에요. 마감시각(처음 15:00)과 쉬는 요일은 가격세트 창 → 배송속성 오늘출발을 고르면 바로 아래에서 판매자센터와 같게 맞춰 주세요."
-      ]
     }
   ],
   "news_seen": [
+    "#e166b3f0e0",
     "#b4f05ad1c3",
     "#a1b7236ef1",
     "#43c463020a",
@@ -451,55 +451,18 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.07.1",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.07.1/MODUMODU-update.zip",
+        "sha256": "8cf1e1bfc40acc0996a5359371d3a4314cd25dfe3862c98b786ef0c62113c782",
+        "published_at": 1796597738,
+        "ready_at": 1796684138
+      },
+      {
         "version": "2026.12.04.28",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.28/MODUMODU-update.zip",
         "sha256": "47bb48c15fdf9cc7f3a0742667f36be906e857da9d3c78f0c374d765a3c18fff",
         "published_at": 1796376502,
         "ready_at": 1796462902
-      },
-      {
-        "version": "2026.12.04.23",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.23/MODUMODU-update.zip",
-        "sha256": "ccc7849b450ec4807bffa48166b7b13c73f87ac873555bfd37dd5021e2a131f2",
-        "published_at": 1796372978,
-        "ready_at": 1796459378
-      },
-      {
-        "version": "2026.12.04.20",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.20/MODUMODU-update.zip",
-        "sha256": "69aeacaa7ba8a1c67c7390f4de4652d46090cf02532c7534714aa07b14282965",
-        "published_at": 1796369059,
-        "ready_at": 1796455459
-      },
-      {
-        "version": "2026.12.04.16",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.16/MODUMODU-update.zip",
-        "sha256": "68ee16318b2403dccdec153ee55bc090a791a31ef90225defe7d1fa32f5a2330",
-        "published_at": 1796362223,
-        "ready_at": 1796448623
-      },
-      {
-        "version": "2026.12.04.4",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.04.4/MODUMODU-update.zip",
-        "sha256": "5decbcfc51f285ecae619832689433b86cccee132f031249a459d61a6588d542",
-        "published_at": 1796339157,
-        "ready_at": 1796425557
-      },
-      {
-        "version": "2026.12.03.25",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.03.25/MODUMODU-update.zip",
-        "sha256": "cf20adc573df6147433fc1947117e782cf4fbad682c9627f27485b1f640f064c",
-        "published_at": 1796286888,
-        "ready_at": 1796373288,
-        "blocked": true,
-        "auto_hold": "테스트용 2026.12.03.25 오류 보고"
-      },
-      {
-        "version": "2026.12.03.23",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.03.23/MODUMODU-update.zip",
-        "sha256": "072235b368ea311487be94c0bb680e543cb0e475af8f347a6ef29fbe499bd081",
-        "published_at": 1796281722,
-        "ready_at": 1796368122
       }
     ]
   }

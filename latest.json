@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.07.4",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.07.4/MODUMODU-update.zip",
+  "version": "2026.12.07.5",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.07.5/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "6d047ef2b1973ea67d9b2dd1d13cfebee19c394d22c469e15b9a48ccf78e28b4",
+  "sha256": "8c40da0726c13a086f04d2ea7796e2f4de7ad4e19a1282e8a1ffcd4446e7dd22",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.07.5",
+      "title": "켤 때 뒤에서 하던 배송비 채우기를 없앴어요",
+      "items": [
+        "프로그램을 켜면 뒤에서 공급처 사이트를 다시 읽어 예전 상품의 빈 배송비를 채우던 기능을 없앴어요. 이미 들어 있는 배송비, 상품을 담을 때 넣는 배송비, 마진율 계산은 그대로예요."
+      ]
+    },
     {
       "version": "2026.12.07.1",
       "title": "여러 상품 카테고리를 상품명 전체 네이버 검색으로 찾아요",
@@ -144,17 +151,10 @@
       "items": [
         "업데이트를 받는 동안 정주영·이병철·스티브 잡스·일론 머스크·제프 베이조스·워런 버핏 같은 기업가의 명언이 말한 사람 이름과 함께 나와요. 예전 응원 한마디도 그대로 섞여 나오고, 업데이트할 때마다 다른 글이에요."
       ]
-    },
-    {
-      "version": "2026.12.01.11",
-      "title": "네이버광고 '광고 계정' 탭 → '광고계정API', 글씨 크게·쉽게",
-      "items": [
-        "광고관리 > 네이버광고의 광고 계정 탭 이름이 광고계정API로 바뀌었어요.",
-        "글씨를 크게 하고, 위에 키 넣는 법 3단계를 붙였어요. 칸마다 무엇을 어디서 복사하는지 한 줄 안내가 있고, CUSTOMER_ID는 고객번호처럼 우리말을 함께 써요."
-      ]
     }
   ],
   "news_seen": [
+    "#16be48b3a3",
     "#e166b3f0e0",
     "#b4f05ad1c3",
     "#a1b7236ef1",
@@ -450,6 +450,13 @@
   "alpha": {
     "delay_hours": 24,
     "versions": [
+      {
+        "version": "2026.12.07.5",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.07.5/MODUMODU-update.zip",
+        "sha256": "8c40da0726c13a086f04d2ea7796e2f4de7ad4e19a1282e8a1ffcd4446e7dd22",
+        "published_at": 1796616696,
+        "ready_at": 1796703096
+      },
       {
         "version": "2026.12.07.4",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.07.4/MODUMODU-update.zip",

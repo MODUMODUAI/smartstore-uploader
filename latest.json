@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.08.18",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.18/MODUMODU-update.zip",
+  "version": "2026.12.08.21",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.21/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "2125994f06d000f84dbc9cac825e5fad77eaab16092ecc5b5ea09db3a26aada6",
+  "sha256": "af7d22ac4db78f4ca457d3f5f4c4e761493dd7d8798c7c3570c848c6c830c9f1",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
     {
@@ -454,6 +454,13 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.08.21",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.21/MODUMODU-update.zip",
+        "sha256": "af7d22ac4db78f4ca457d3f5f4c4e761493dd7d8798c7c3570c848c6c830c9f1",
+        "published_at": 1796715103,
+        "ready_at": 1796801503
+      },
+      {
         "version": "2026.12.08.18",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.18/MODUMODU-update.zip",
         "sha256": "2125994f06d000f84dbc9cac825e5fad77eaab16092ecc5b5ea09db3a26aada6",
@@ -508,22 +515,6 @@
         "sha256": "db366511a7571bbadbf1c8eb2369ad05ca8e49108824fb3ab97509aee1fc33d3",
         "published_at": 1796628115,
         "ready_at": 1796714515
-      },
-      {
-        "version": "2026.12.07.7",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.07.7/MODUMODU-update.zip",
-        "sha256": "1a5b42f5293d076d9c57a604dbc605002070e26bf56ba41d668118aac1957a61",
-        "published_at": 1796622210,
-        "ready_at": 1796708610,
-        "blocked": true,
-        "auto_hold": "테스트용 2026.12.07.7 오류 보고"
-      },
-      {
-        "version": "2026.12.07.6",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.07.6/MODUMODU-update.zip",
-        "sha256": "17c9f08046d5b412878ace9b5ddd4aea5b4a92f0402fd0fe2e7c2c60f89453bc",
-        "published_at": 1796621735,
-        "ready_at": 1796708135
       }
     ]
   }

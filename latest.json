@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.08.26",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.26/MODUMODU-update.zip",
+  "version": "2026.12.08.27",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.27/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "f84253966476d7534cdfeb4eecaaf9fad60d717e2ecd12b2f274ab96d70e8b5f",
+  "sha256": "f7bee4344c8025a0bf77b10eb316ee84b119cec101fbf9d91b922281903a3795",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.08.27",
+      "title": "상품표 모델명 옆에 옵션 표시가 생겼어요",
+      "items": [
+        "상품관리 상품표 모델명 칸 오른쪽에 옵션이 있는 상품은 작은 ○, 옵션이 없는 상품은 작은 ✕가 보여요. 마우스를 올리면 옵션 개수가 나와요."
+      ]
+    },
     {
       "version": "2026.12.08.18",
       "title": "상품관리 '모델명만들기' 메뉴가 생겼어요",
@@ -141,17 +148,10 @@
       "items": [
         "왼쪽 메뉴 마케팅 글쓰기 → 티스토리가 열려요. 스토어마다 티스토리 주소를 넣고, 열린 Chrome 창에서 카카오 계정으로 한 번 로그인하면 체크한 상품을 올리거나 매일 정한 시각에 최근 등록 상품을 자동으로 올려요. 도움말 → 블로그 발행."
       ]
-    },
-    {
-      "version": "2026.12.01.48",
-      "title": "네이버 블로그 화면: 저장해도 화면이 그대로, 완전 자동은 스토어별로 한눈에",
-      "items": [
-        "마케팅 글쓰기 → 네이버 블로그에서 로그인 정보나 완전 자동을 저장해도 다른 화면으로 넘어가지 않고 블로그 화면에 그대로 있어요.",
-        "완전 자동 칸 위에 스토어(블로그)마다 켜짐/꺼짐·매일 시각·개수·간격·담당 PC·마지막 결과를 표로 함께 보여 줘요. 줄을 누르면 아래에서 그 스토어 설정을 바로 고칠 수 있어요."
-      ]
     }
   ],
   "news_seen": [
+    "#eb40d6e9eb",
     "#2ae66002c2",
     "#dfa60009dd",
     "#fbf392855b",
@@ -453,6 +453,13 @@
   "alpha": {
     "delay_hours": 24,
     "versions": [
+      {
+        "version": "2026.12.08.27",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.27/MODUMODU-update.zip",
+        "sha256": "f7bee4344c8025a0bf77b10eb316ee84b119cec101fbf9d91b922281903a3795",
+        "published_at": 1796723630,
+        "ready_at": 1796810030
+      },
       {
         "version": "2026.12.08.26",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.26/MODUMODU-update.zip",

@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.08.9",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.9/MODUMODU-update.zip",
+  "version": "2026.12.08.12",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.12/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "4fce42ede16a4395c925e02c17d8812a4d62aeb7073f6f49076cd69ee9102385",
+  "sha256": "8b3d0ec9d4bb2254d49034d896b007fadc3c3d8c47c1e61e5d963f5a6778c3c2",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.08.12",
+      "title": "유튜브·틱톡·인스타·스레드 로그인, 상품관리 '마케팅 글쓰기' 단추",
+      "items": [
+        "상품관리의 블로그 발행 단추가 마케팅 글쓰기로 바뀌었어요. 상품을 체크하고 누르면 네이버 블로그·티스토리·클립·릴스·쇼츠·틱톡·스레드 중 골라요. 숏폼 화면 위 로그인 창 열기로 채널마다 한 번 로그인하면, 유튜브 쇼츠·틱톡은 바로 올리기로 자동으로 올라가요."
+      ]
+    },
     {
       "version": "2026.12.08.9",
       "title": "마케팅 글쓰기에 네이버 클립·릴스·쇼츠·틱톡·스레드가 생겼어요",
@@ -142,17 +149,10 @@
       "items": [
         "월별 추이(건수·금액·마진액) 왼쪽 위 마켓별을 누르면 막대가 마켓 색으로 나뉘어 쌓여요. 작년·재작년 막대도 같은 색으로 나뉘어 마켓마다 비교할 수 있어요. 전체를 누르면 예전처럼 봐요."
       ]
-    },
-    {
-      "version": "2026.12.01.31",
-      "title": "마스터·직원 PC는 '마스터 인증'을 자동으로 받아요",
-      "items": [
-        "'여러 PC 같이 쓰기'에 연결된 마스터·직원 PC는 회원 서버에서 이 PC용 마스터 인증을 알아서 받아요. 할 일은 없어요.",
-        "연결이 안 된 PC는 위쪽에 노란 마스터 인증 없음이 보여요. 눌러서 마스터 동기화 비밀번호를 넣으면 사라져요. 지금은 안내만 하고 아무것도 막지 않아요."
-      ]
     }
   ],
   "news_seen": [
+    "#fbf392855b",
     "#eb20bd3c9a",
     "#417721ea70",
     "#16be48b3a3",
@@ -452,6 +452,13 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.08.12",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.12/MODUMODU-update.zip",
+        "sha256": "8b3d0ec9d4bb2254d49034d896b007fadc3c3d8c47c1e61e5d963f5a6778c3c2",
+        "published_at": 1796710113,
+        "ready_at": 1796796513
+      },
+      {
         "version": "2026.12.08.9",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.9/MODUMODU-update.zip",
         "sha256": "4fce42ede16a4395c925e02c17d8812a4d62aeb7073f6f49076cd69ee9102385",
@@ -508,13 +515,6 @@
         "sha256": "17c9f08046d5b412878ace9b5ddd4aea5b4a92f0402fd0fe2e7c2c60f89453bc",
         "published_at": 1796621735,
         "ready_at": 1796708135
-      },
-      {
-        "version": "2026.12.07.5",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.07.5/MODUMODU-update.zip",
-        "sha256": "8c40da0726c13a086f04d2ea7796e2f4de7ad4e19a1282e8a1ffcd4446e7dd22",
-        "published_at": 1796616696,
-        "ready_at": 1796703096
       }
     ]
   }

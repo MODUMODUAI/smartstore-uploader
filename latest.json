@@ -1,12 +1,21 @@
 {
-  "version": "2026.12.09.4",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.4/MODUMODU-update.zip",
+  "version": "2026.12.09.5",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.5/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "c9091c134a84bde611e361894a4819729a02569934daea94b6469a24564f2ba2",
+  "sha256": "1e8c05a68f81c82d0311d333f04b3cd865d346a5e9050de3ee524a4f1ea384db",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.09.5",
+      "title": "AI상품명이 상세페이지 글씨를 더 잘 읽어요",
+      "items": [
+        "예전엔 긴 상세 이미지가 AI에 너무 작게 줄어 들어가 작은 글씨를 못 읽었어요. 이제 글씨가 줄지 않는 크기로 나눠서 보내요. AI 모델은 그대로(Claude Haiku 5.5)예요.",
+        "원상품명 기반: 상세 이미지 6장 × 3조각을 선명하게 읽어요. 상품 1개에 약 7~8원(100개 약 800원).",
+        "카테고리 기반·월간검색어 기반: 예전엔 상세 이미지를 안 봤는데, 이제 상세 이미지 4장 × 3조각과 맨 아래 스펙표를 읽어요. 상품 1개에 약 5원(100개 약 500원)."
+      ]
+    },
     {
       "version": "2026.12.09.4",
       "title": "상품명바꾸기 저장이 바로 끝나요",
@@ -141,16 +150,10 @@
         "예전에 '이 창을 캡처해서 보내 주세요' 경고 창이 뜨던 내용은 이제 창을 띄우지 않고 오류 기록에 남겨요. 그리고 프로그램이 오류 보내기를 자동으로 한 번 보내요 (같은 경고는 하루 한 번, 자동 보내기는 하루 3번까지). 자동으로 못 보냈을 때만 위쪽 오류 보내기를 눌러 주세요.",
         "오류 보내기에 최근 7일 안에 만든 공급처 점검 파일(최대 3개, 비밀번호·키는 가림)도 함께 가요. 마스터는 오류관리나 회원관리 → 받은 오류에서 파일 이름을 눌러 봐요."
       ]
-    },
-    {
-      "version": "2026.12.02.20",
-      "title": "마스터상품에서 보낸 상품·안 보낸 상품 따로 보기",
-      "items": [
-        "상품관리 왼쪽 마스터상품을 누르면 위쪽 상태 옆에 보냄 칸이 생겨요. 보냄·안 보냄을 고르거나, 아래 '마켓별'에서 ○○에 보냄 / ○○에 안 보냄을 고르면 그 상품만 보여요. 상품표 '마켓' 칸 색 칩과 같은 기준(등록 전 대기 포함)이고, 상품검색·공급처·상태와 함께 걸려요."
-      ]
     }
   ],
   "news_seen": [
+    "#f4bb6781d4",
     "#4e8b22d654",
     "#495fc69c42",
     "#9d19ec915b",
@@ -457,6 +460,13 @@
   "alpha": {
     "delay_hours": 24,
     "versions": [
+      {
+        "version": "2026.12.09.5",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.5/MODUMODU-update.zip",
+        "sha256": "1e8c05a68f81c82d0311d333f04b3cd865d346a5e9050de3ee524a4f1ea384db",
+        "published_at": 1796779956,
+        "ready_at": 1796866356
+      },
       {
         "version": "2026.12.09.4",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.4/MODUMODU-update.zip",

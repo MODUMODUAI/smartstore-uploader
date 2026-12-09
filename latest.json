@@ -1,28 +1,28 @@
 {
-  "version": "2026.12.09.11",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.11/MODUMODU-update.zip",
+  "version": "2026.12.09.12",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.12/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "6da8355895a43b2a2d799c53eb5c2b291f8e0f5c99cc290c122bbbc2ba8dbc29",
+  "sha256": "483c1cf4dff89a3349302bab328711abd0952b90c32d87865c7abeefaae9fe6a",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
     {
-      "version": "2026.12.09.11",
+      "version": "2026.12.09.12",
       "title": "공급처 칸에서 내 마켓 이름으로 내상품 찾기",
       "items": [
         "상품관리 위쪽 공급처 칸을 열면 공급처 목록 아래에 내상품가져오기를 한 내 마켓 이름(예: 신일N위시웨이 (내상품 12개))이 있어요. 고르면 그 마켓에서 가져온 상품만 보여요."
       ]
     },
     {
-      "version": "2026.12.09.11",
+      "version": "2026.12.09.12",
       "title": "내상품가져오기 카테고리를 여러 개 고를 수 있어요",
       "items": [
         "내상품가져오기 → 목록 불러오기 뒤 카테고리 칸을 누르면 카테고리 목록이 체크칸으로 열려요. 여러 개 체크하면 그 카테고리 상품이 모두 보여요. 대분류를 체크하면 그 아래 카테고리는 모두 들어가요. 처음엔 대분류만 보이고, 앞의 ▶를 누르면 하위 카테고리가 펼쳐지고 ▼를 누르면 접혀요. 위쪽 '카테고리 찾기'로 이름을 찾고, '모두 풀기'로 한 번에 풀어요."
       ]
     },
     {
-      "version": "2026.12.09.11",
+      "version": "2026.12.09.12",
       "title": "아래 미리보기에 원상품명도 보여요",
       "items": [
         "상품관리에서 상품을 누르면 아래쪽 대표이미지 옆에 지금 상품명과 함께 그 밑에 원상품명(공급처에서 가져온 이름)이 한 줄 더 보여요. 길면 마우스를 올리면 전체가 보여요."
@@ -463,11 +463,11 @@
     "delay_hours": 24,
     "versions": [
       {
-        "version": "2026.12.09.11",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.11/MODUMODU-update.zip",
-        "sha256": "6da8355895a43b2a2d799c53eb5c2b291f8e0f5c99cc290c122bbbc2ba8dbc29",
-        "published_at": 1796790060,
-        "ready_at": 1796876460
+        "version": "2026.12.09.12",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.12/MODUMODU-update.zip",
+        "sha256": "483c1cf4dff89a3349302bab328711abd0952b90c32d87865c7abeefaae9fe6a",
+        "published_at": 1796790253,
+        "ready_at": 1796876653
       },
       {
         "version": "2026.12.09.5",

@@ -1,12 +1,20 @@
 {
-  "version": "2026.12.09.23",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.23/MODUMODU-update.zip",
+  "version": "2026.12.09.25",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.25/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "ed4e6b6e56717f4d7e59bd9eb2896f27407d0f906581095caa95690e69339207",
+  "sha256": "9581569560edce503bde4f73a746e5f6a60ea98ac20d08ee51d9f36687a6e8c0",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.09.25",
+      "title": "월간검색어 상품명에 상세페이지 정보도 넣어요",
+      "items": [
+        "상품명바꾸기·AI상품명·AI원클릭의 월간검색어 기반은 이제 월간검색어로 뼈대를 만들고, 상세페이지(글·이미지 속 글자)에서 확인한 용량·크기·출력 같은 수치나 저소음·타이머 같은 기능을 1~3개 함께 넣어요.",
+        "상품명 속 수치가 원상품명과 다르면 상세페이지에 적힌 값으로 바로잡아요. 상세페이지에 없는 수치·기능은 넣지 않아요. 카테고리 기반·원상품명 기반은 예전 그대로예요."
+      ]
+    },
     {
       "version": "2026.12.09.23",
       "title": "AI카테고리 버튼, AI원클릭도 카테고리부터",
@@ -143,16 +151,10 @@
       "items": [
         "프로그램을 켜면 뒤에서 공급처 사이트를 다시 읽어 예전 상품의 빈 배송비를 채우던 기능을 없앴어요. 이미 들어 있는 배송비, 상품을 담을 때 넣는 배송비, 마진율 계산은 그대로예요."
       ]
-    },
-    {
-      "version": "2026.12.07.1",
-      "title": "여러 상품 카테고리를 상품명 전체 네이버 검색으로 찾아요",
-      "items": [
-        "상품을 2개 이상 체크하고 카테고리바꾸기를 누르면, 상품마다 상품명 전체로 네이버쇼핑을 검색해 가장 많이 쓰는 카테고리를 표로 보여 줘요. 바꿀 상품만 체크하고 초록 상품마다 찾은 카테고리로 저장을 누르세요. 후보는 칸을 눌러 다른 것으로 고를 수 있어요."
-      ]
     }
   ],
   "news_seen": [
+    "#6a7d7b8606",
     "#22793745c2",
     "#ab0e290bc9",
     "#1b9392ce9f",
@@ -467,6 +469,13 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.09.25",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.25/MODUMODU-update.zip",
+        "sha256": "9581569560edce503bde4f73a746e5f6a60ea98ac20d08ee51d9f36687a6e8c0",
+        "published_at": 1796800998,
+        "ready_at": 1796887398
+      },
+      {
         "version": "2026.12.09.23",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.23/MODUMODU-update.zip",
         "sha256": "ed4e6b6e56717f4d7e59bd9eb2896f27407d0f906581095caa95690e69339207",
@@ -535,13 +544,6 @@
         "sha256": "2125994f06d000f84dbc9cac825e5fad77eaab16092ecc5b5ea09db3a26aada6",
         "published_at": 1796712959,
         "ready_at": 1796799359
-      },
-      {
-        "version": "2026.12.08.12",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.12/MODUMODU-update.zip",
-        "sha256": "8b3d0ec9d4bb2254d49034d896b007fadc3c3d8c47c1e61e5d963f5a6778c3c2",
-        "published_at": 1796710113,
-        "ready_at": 1796796513
       }
     ]
   }

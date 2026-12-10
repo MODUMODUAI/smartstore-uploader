@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.09.28",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.28/MODUMODU-update.zip",
+  "version": "2026.12.10.4",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.4/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "a02183bf82e319233a996f840883c949404f71cf45ca283da25092783cc097cb",
+  "sha256": "f5e8b090ad79a69969ab0d4856795901f345189331df6d3e3b30a2432bbea27c",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
     {
@@ -470,6 +470,13 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.10.4",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.4/MODUMODU-update.zip",
+        "sha256": "f5e8b090ad79a69969ab0d4856795901f345189331df6d3e3b30a2432bbea27c",
+        "published_at": 1796865046,
+        "ready_at": 1796951446
+      },
+      {
         "version": "2026.12.09.28",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.28/MODUMODU-update.zip",
         "sha256": "a02183bf82e319233a996f840883c949404f71cf45ca283da25092783cc097cb",
@@ -510,20 +517,6 @@
         "sha256": "c9091c134a84bde611e361894a4819729a02569934daea94b6469a24564f2ba2",
         "published_at": 1796776306,
         "ready_at": 1796862706
-      },
-      {
-        "version": "2026.12.08.27",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.27/MODUMODU-update.zip",
-        "sha256": "f7bee4344c8025a0bf77b10eb316ee84b119cec101fbf9d91b922281903a3795",
-        "published_at": 1796723630,
-        "ready_at": 1796810030
-      },
-      {
-        "version": "2026.12.08.26",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.08.26/MODUMODU-update.zip",
-        "sha256": "f84253966476d7534cdfeb4eecaaf9fad60d717e2ecd12b2f274ab96d70e8b5f",
-        "published_at": 1796721955,
-        "ready_at": 1796808355
       }
     ]
   }

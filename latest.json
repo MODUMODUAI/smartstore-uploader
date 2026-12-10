@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.10.27",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.27/MODUMODU-update.zip",
+  "version": "2026.12.10.35",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.35/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "c89e7c0fb430a9168ed312c8554618d0cb5e5ea43c56c685d5e50b38168fa615",
+  "sha256": "afde0f60d87c75fdbfbe9c19e8b20ab2bab7d4f21024c10ca4bd1cfb9a569475",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.10.35",
+      "title": "공급처가 막은 분류는 공급처 안내를 그대로 보여 줘요",
+      "items": [
+        "상품담기에서 까꿍박스 같은 공급처 분류를 눌렀을 때 공급처가 \"사업자 승인 후 구매가능한 분류입니다\" 같은 알림만 보여 주면, 예전엔 그냥 상품 0개로 보였어요. 이제 그 알림 글과 함께 \"공급처 승인을 받은 뒤 다시 불러와 주세요\"라고 알려 줘요."
+      ]
+    },
     {
       "version": "2026.12.10.24",
       "title": "공급처마다 따로 상품담기",
@@ -146,16 +153,10 @@
       "items": [
         "마케팅 글쓰기 숏폼 화면의 계정 줄 아래 로그인 정보에 아이디·비밀번호를 저장하면, 로그인 창 열기가 자동으로 로그인해 봐요. 비밀번호는 이 PC에만 암호화해 둬요. 2단계 인증·보안문자가 나오면 열린 창에서 직접 마무리해 주세요."
       ]
-    },
-    {
-      "version": "2026.12.08.12",
-      "title": "유튜브·틱톡·인스타·스레드 로그인, 상품관리 '마케팅 글쓰기' 단추",
-      "items": [
-        "상품관리의 블로그 발행 단추가 마케팅 글쓰기로 바뀌었어요. 상품을 체크하고 누르면 네이버 블로그·티스토리·클립·릴스·쇼츠·틱톡·스레드 중 골라요. 숏폼 화면 위 로그인 창 열기로 채널마다 한 번 로그인하면, 유튜브 쇼츠·틱톡은 바로 올리기로 자동으로 올라가요."
-      ]
     }
   ],
   "news_seen": [
+    "#5fba421634",
     "#6ee547a0c5",
     "#9801bd8f6a",
     "#3e468f7891",
@@ -474,11 +475,20 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.10.35",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.35/MODUMODU-update.zip",
+        "sha256": "afde0f60d87c75fdbfbe9c19e8b20ab2bab7d4f21024c10ca4bd1cfb9a569475",
+        "published_at": 1796886748,
+        "ready_at": 1796973148
+      },
+      {
         "version": "2026.12.10.27",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.27/MODUMODU-update.zip",
         "sha256": "c89e7c0fb430a9168ed312c8554618d0cb5e5ea43c56c685d5e50b38168fa615",
         "published_at": 1796882772,
-        "ready_at": 1796969172
+        "ready_at": 1796969172,
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.10.27 오류 보고"
       },
       {
         "version": "2026.12.10.24",
@@ -556,13 +566,6 @@
         "sha256": "ed4e6b6e56717f4d7e59bd9eb2896f27407d0f906581095caa95690e69339207",
         "published_at": 1796799264,
         "ready_at": 1796885664
-      },
-      {
-        "version": "2026.12.09.12",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.12/MODUMODU-update.zip",
-        "sha256": "483c1cf4dff89a3349302bab328711abd0952b90c32d87865c7abeefaae9fe6a",
-        "published_at": 1796790253,
-        "ready_at": 1796876653
       }
     ]
   }

@@ -1,12 +1,20 @@
 {
-  "version": "2026.12.10.15",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.15/MODUMODU-update.zip",
+  "version": "2026.12.10.19",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.19/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "2e3c0739a33cf37a75c0fce91efd1e51b1da3aff325f6c3e788221767ed6ff43",
+  "sha256": "170c248175bccad2b84b830a979b3cb843378483f09f878d6fae097f4682153d",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.10.19",
+      "title": "이미 담은 상품을 다시 담아도 가공한 내용이 지워지지 않아요",
+      "items": [
+        "상품담기 공급처 목록에서 이미 담은 상품을 다시 체크해 담으면, 예전엔 AI 상품명·태그·상세페이지·이미지가 공급처 원래 값으로 돌아갔어요. 이제 그 상품은 그대로 두고 \"이미 담은 상품이라 다시 담지 않았습니다\"라고 알려 줘요. 가격·품절을 새로 맞추려면 상품관리의 정보업데이트를 쓰세요.",
+        "여러 개를 담다 몇 개가 실패해도, 잘 담긴 상품의 경고 칸에 다른 상품의 실패 안내가 남지 않아요."
+      ]
+    },
     {
       "version": "2026.12.09.28",
       "title": "손으로 고친 모델명·상품명이 되돌아가지 않아요",
@@ -144,16 +152,10 @@
       "items": [
         "상품을 체크하고 왼쪽 마케팅 글쓰기에서 채널을 고른 뒤 AI 글 만들기 → 영상 만들기를 누르면, 상세페이지를 위에서 아래로 훑는 세로 영상과 그 채널에 맞는 글이 만들어져요. 영상 저장·글 복사 뒤 올리기 화면 열기로 올리세요 (네이버 클립은 휴대폰 네이버 블로그 앱에서)."
       ]
-    },
-    {
-      "version": "2026.12.08.4",
-      "title": "공급사를 건너가며 봐도 느려지지 않아요",
-      "items": [
-        "상품담기에서 공급사 목록을 열면 뒤에서 배송비·품절을 확인하려고 상품 페이지를 더 읽어요. 이제 이 확인은 지금 보고 있는 공급사만 해요. 다른 공급사로 넘어가면 앞 공급사의 남은 확인은 멈추고, 그 공급사로 다시 오면 이어서 해요."
-      ]
     }
   ],
   "news_seen": [
+    "#6ee547a0c5",
     "#3e468f7891",
     "#6a7d7b8606",
     "#22793745c2",
@@ -470,6 +472,13 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.10.19",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.19/MODUMODU-update.zip",
+        "sha256": "170c248175bccad2b84b830a979b3cb843378483f09f878d6fae097f4682153d",
+        "published_at": 1796878695,
+        "ready_at": 1796965095
+      },
+      {
         "version": "2026.12.10.15",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.15/MODUMODU-update.zip",
         "sha256": "2e3c0739a33cf37a75c0fce91efd1e51b1da3aff325f6c3e788221767ed6ff43",
@@ -526,13 +535,6 @@
         "sha256": "483c1cf4dff89a3349302bab328711abd0952b90c32d87865c7abeefaae9fe6a",
         "published_at": 1796790253,
         "ready_at": 1796876653
-      },
-      {
-        "version": "2026.12.09.5",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.5/MODUMODU-update.zip",
-        "sha256": "1e8c05a68f81c82d0311d333f04b3cd865d346a5e9050de3ee524a4f1ea384db",
-        "published_at": 1796779956,
-        "ready_at": 1796866356
       }
     ]
   }

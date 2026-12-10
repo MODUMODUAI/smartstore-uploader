@@ -1,12 +1,20 @@
 {
-  "version": "2026.12.10.19",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.19/MODUMODU-update.zip",
+  "version": "2026.12.10.24",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.24/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "170c248175bccad2b84b830a979b3cb843378483f09f878d6fae097f4682153d",
+  "sha256": "e6ef7b2b050f3818d9923dc8ca74ca27c6ad77720354bd9911265a8dd57cdf4e",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.10.24",
+      "title": "공급처마다 따로 상품담기",
+      "items": [
+        "한 공급처 상품을 담는 동안 다른 공급처에서 상품관리로 보내기를 누르면, 앞 공급처가 끝날 때까지 기다리지 않고 바로 같이 담아요. 같은 공급처를 또 누르면 예전처럼 앞 담기가 끝난 뒤 이어서 담아요.",
+        "고도몰 공급처(리빙하임·삼항LED·머레이 등)도 한 곳이 오래 걸려도 다른 고도몰 공급처는 기다리지 않아요."
+      ]
+    },
     {
       "version": "2026.12.10.19",
       "title": "이미 담은 상품을 다시 담아도 가공한 내용이 지워지지 않아요",
@@ -145,17 +153,11 @@
       "items": [
         "상품관리의 블로그 발행 단추가 마케팅 글쓰기로 바뀌었어요. 상품을 체크하고 누르면 네이버 블로그·티스토리·클립·릴스·쇼츠·틱톡·스레드 중 골라요. 숏폼 화면 위 로그인 창 열기로 채널마다 한 번 로그인하면, 유튜브 쇼츠·틱톡은 바로 올리기로 자동으로 올라가요."
       ]
-    },
-    {
-      "version": "2026.12.08.9",
-      "title": "마케팅 글쓰기에 네이버 클립·릴스·쇼츠·틱톡·스레드가 생겼어요",
-      "items": [
-        "상품을 체크하고 왼쪽 마케팅 글쓰기에서 채널을 고른 뒤 AI 글 만들기 → 영상 만들기를 누르면, 상세페이지를 위에서 아래로 훑는 세로 영상과 그 채널에 맞는 글이 만들어져요. 영상 저장·글 복사 뒤 올리기 화면 열기로 올리세요 (네이버 클립은 휴대폰 네이버 블로그 앱에서)."
-      ]
     }
   ],
   "news_seen": [
     "#6ee547a0c5",
+    "#9801bd8f6a",
     "#3e468f7891",
     "#6a7d7b8606",
     "#22793745c2",
@@ -472,25 +474,38 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.10.24",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.24/MODUMODU-update.zip",
+        "sha256": "e6ef7b2b050f3818d9923dc8ca74ca27c6ad77720354bd9911265a8dd57cdf4e",
+        "published_at": 1796881167,
+        "ready_at": 1796967567
+      },
+      {
         "version": "2026.12.10.19",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.19/MODUMODU-update.zip",
         "sha256": "170c248175bccad2b84b830a979b3cb843378483f09f878d6fae097f4682153d",
         "published_at": 1796878695,
-        "ready_at": 1796965095
+        "ready_at": 1796965095,
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.09.28 오류 보고"
       },
       {
         "version": "2026.12.10.15",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.15/MODUMODU-update.zip",
         "sha256": "2e3c0739a33cf37a75c0fce91efd1e51b1da3aff325f6c3e788221767ed6ff43",
         "published_at": 1796875516,
-        "ready_at": 1796961916
+        "ready_at": 1796961916,
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.09.28 오류 보고"
       },
       {
         "version": "2026.12.10.13",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.13/MODUMODU-update.zip",
         "sha256": "7985b33691f6bba931a98345b01caa7c6d33b9456a7bec024cde5ed3fd8ce855",
         "published_at": 1796875079,
-        "ready_at": 1796961479
+        "ready_at": 1796961479,
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.09.28 오류 보고"
       },
       {
         "version": "2026.12.10.6",
@@ -506,14 +521,18 @@
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.4/MODUMODU-update.zip",
         "sha256": "f5e8b090ad79a69969ab0d4856795901f345189331df6d3e3b30a2432bbea27c",
         "published_at": 1796865046,
-        "ready_at": 1796951446
+        "ready_at": 1796951446,
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.09.28 오류 보고"
       },
       {
         "version": "2026.12.09.28",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.09.28/MODUMODU-update.zip",
         "sha256": "a02183bf82e319233a996f840883c949404f71cf45ca283da25092783cc097cb",
         "published_at": 1796808536,
-        "ready_at": 1796894936
+        "ready_at": 1796894936,
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.09.28 오류 보고"
       },
       {
         "version": "2026.12.09.25",

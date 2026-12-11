@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.11.3",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.11.3/MODUMODU-update.zip",
+  "version": "2026.12.11.7",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.11.7/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "0a02e4a3b9d00412d73a97607fb67a83dd233782d8339bbb21bcaa57efb14584",
+  "sha256": "c697ab797c8808347b285e87b7a5d110d3a90c36bfcfa8d3c061700d4b67bb2b",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.11.7",
+      "title": "공급처 로그인 창은 공급처로그인을 눌렀을 때만 떠요",
+      "items": [
+        "상품등록·상품담기·AI 작업 중에 뒤에서 공급처 정보를 읽던 작업이 공급처 같은 공급처 로그인 창(Chrome)을 띄우던 것을 막았어요. 뒤에서는 화면에 안 보이는 로그인만 해 보고, 안 되면 다음에 다시 해요. 창으로 로그인하려면 공급처관리에서 공급처로그인을 누르세요."
+      ]
+    },
     {
       "version": "2026.12.11.3",
       "title": "AI상품명 중에 공급처 로그인 창이 뜨지 않아요",
@@ -146,16 +153,10 @@
         "상품관리 표를 100개씩 나누어 볼 때 전체선택 칸을 누르면 지금 화면을 고르고, 위쪽에 전체 N개 모두 고르기 단추가 나와요. 누르면 모든 화면의 상품을 골라 AI원클릭·등록을 500개 넘게도 한 번에 해요.",
         "1쪽에서 고르고 ▶ 로 넘겨 2쪽에서 더 골라도 둘 다 함께 해요. 예전엔 지금 화면 100개만 하고 멈췄어요."
       ]
-    },
-    {
-      "version": "2026.12.09.4",
-      "title": "AI원클릭 한 상품·안 한 상품 따로 보기",
-      "items": [
-        "상품관리 위쪽 상품검색 바로 오른쪽 AI원클릭 칸에서 함이나 안 함을 고르면 그 상품만 보여요. AI원클릭이 성공한 상품이 '함'이에요. 상품검색·공급처·상태 같은 다른 조건과 함께 걸려요. AI원클릭은 한 번에 고르는 개수 제한이 없어요."
-      ]
     }
   ],
   "news_seen": [
+    "#5d97d2e7e7",
     "#a5289ef64f",
     "#257fa8a860",
     "#305079bf1e",
@@ -479,6 +480,13 @@
   "alpha": {
     "delay_hours": 24,
     "versions": [
+      {
+        "version": "2026.12.11.7",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.11.7/MODUMODU-update.zip",
+        "sha256": "c697ab797c8808347b285e87b7a5d110d3a90c36bfcfa8d3c061700d4b67bb2b",
+        "published_at": 1796958314,
+        "ready_at": 1797044714
+      },
       {
         "version": "2026.12.11.3",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.11.3/MODUMODU-update.zip",

@@ -1,12 +1,20 @@
 {
-  "version": "2026.12.11.14",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.11.14/MODUMODU-update.zip",
+  "version": "2026.12.11.16",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.11.16/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "f34e30b75e1340f2206089f80f93b57ea389c3b37829e12b251387416e678211",
+  "sha256": "435e5818fb1c987840b3ddaa5898f92b5c7c413c70be236d6e8e88d84d763d6e",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.11.16",
+      "title": "여러 상품 카테고리바꾸기를 뒤에서 해요",
+      "items": [
+        "상품을 2개 이상 체크하고 카테고리바꾸기를 누르면 창이 뜨지 않고 카테고리바꾸기를 뒤에서 해요. 상품마다 상품명 전체로 네이버쇼핑을 검색해 찾은 카테고리를 바로 넣고, 그동안 다른 작업을 해도 돼요. 진행과 결과는 아래 작업상태 칸에 나와요.",
+        "'안 맞을 수 있음'이거나 못 찾은 상품은 넣지 않고 작업기록에 이유를 남겨요. 그런 상품은 하나만 골라 카테고리바꾸기를 누르면 예전처럼 창에서 직접 고를 수 있어요."
+      ]
+    },
     {
       "version": "2026.12.11.7",
       "title": "공급처 로그인 창은 공급처로그인을 눌렀을 때만 떠요",
@@ -145,17 +153,10 @@
       "items": [
         "상품명바꾸기에서 저장을 누르면 상품 전체 목록을 다시 받지 않고 그 상품만 바꿔서, 창이 바로 닫혀요. 상품이 많을 때 한 개씩 고치기가 훨씬 빨라졌어요."
       ]
-    },
-    {
-      "version": "2026.12.09.4",
-      "title": "여러 화면의 상품을 한 번에 골라 AI원클릭해요",
-      "items": [
-        "상품관리 표를 100개씩 나누어 볼 때 전체선택 칸을 누르면 지금 화면을 고르고, 위쪽에 전체 N개 모두 고르기 단추가 나와요. 누르면 모든 화면의 상품을 골라 AI원클릭·등록을 500개 넘게도 한 번에 해요.",
-        "1쪽에서 고르고 ▶ 로 넘겨 2쪽에서 더 골라도 둘 다 함께 해요. 예전엔 지금 화면 100개만 하고 멈췄어요."
-      ]
     }
   ],
   "news_seen": [
+    "#358d74aa9e",
     "#5d97d2e7e7",
     "#a5289ef64f",
     "#257fa8a860",
@@ -480,6 +481,13 @@
   "alpha": {
     "delay_hours": 24,
     "versions": [
+      {
+        "version": "2026.12.11.16",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.11.16/MODUMODU-update.zip",
+        "sha256": "435e5818fb1c987840b3ddaa5898f92b5c7c413c70be236d6e8e88d84d763d6e",
+        "published_at": 1796972684,
+        "ready_at": 1797059084
+      },
       {
         "version": "2026.12.11.14",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.11.14/MODUMODU-update.zip",

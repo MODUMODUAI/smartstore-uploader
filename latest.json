@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.10.49",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.49/MODUMODU-update.zip",
+  "version": "2026.12.11.3",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.11.3/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "226aa079a8a10950f7cfd945ce9ceec852e8879a33dd74ebb8d2200cd48ad5c7",
+  "sha256": "0a02e4a3b9d00412d73a97607fb67a83dd233782d8339bbb21bcaa57efb14584",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.11.3",
+      "title": "AI상품명 중에 공급처 로그인 창이 뜨지 않아요",
+      "items": [
+        "AI상품명을 돌리는 동안 뒤에서 공급처 정보를 읽던 작업이 공급처 로그인 창(Chrome)을 갑자기 띄우던 것을 막았어요. 그동안은 화면에 안 보이는 로그인만 해 보고, 안 되면 다음에 다시 해요. 직접 누른 공급처로그인은 예전처럼 창이 열려요."
+      ]
+    },
     {
       "version": "2026.12.10.49",
       "title": "삼항LED·룸앤오피스·리빙하임 상세페이지가 제대로 들어가요",
@@ -146,16 +153,10 @@
       "items": [
         "상품관리 위쪽 상품검색 바로 오른쪽 AI원클릭 칸에서 함이나 안 함을 고르면 그 상품만 보여요. AI원클릭이 성공한 상품이 '함'이에요. 상품검색·공급처·상태 같은 다른 조건과 함께 걸려요. AI원클릭은 한 번에 고르는 개수 제한이 없어요."
       ]
-    },
-    {
-      "version": "2026.12.09.4",
-      "title": "상품관리 표를 50·100·200·300·500개씩 봐요",
-      "items": [
-        "상품관리 위쪽 보기에서 한 화면에 볼 상품 수(50·100·200·300·500개씩)를 고르고, ◀ ▶로 앞·다음 화면을 봐요. 전체선택은 지금 화면 상품만 골라요. 위쪽 블로그 고르기는 없앴어요."
-      ]
     }
   ],
   "news_seen": [
+    "#a5289ef64f",
     "#257fa8a860",
     "#305079bf1e",
     "#f2811848ff",
@@ -478,6 +479,13 @@
   "alpha": {
     "delay_hours": 24,
     "versions": [
+      {
+        "version": "2026.12.11.3",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.11.3/MODUMODU-update.zip",
+        "sha256": "0a02e4a3b9d00412d73a97607fb67a83dd233782d8339bbb21bcaa57efb14584",
+        "published_at": 1796949890,
+        "ready_at": 1797036290
+      },
       {
         "version": "2026.12.10.49",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.10.49/MODUMODU-update.zip",

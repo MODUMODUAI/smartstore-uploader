@@ -486,7 +486,9 @@
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.12.5/MODUMODU-update.zip",
         "sha256": "da40e86c7d4158a9a51e21df2c3067ff0e8e455d572bbd565f402ac722f8d049",
         "published_at": 1797067272,
-        "ready_at": 1797153672
+        "ready_at": 1797153672,
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.12.5 오류 보고"
       },
       {
         "version": "2026.12.12.2",

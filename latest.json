@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.14.3",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.14.3/MODUMODU-update.zip",
+  "version": "2026.12.14.5",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.14.5/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "9f00e30a1935c6e259902e674b40eacf15e1d3b07f5734fed9d3d1f695500e03",
+  "sha256": "af604bed0569e68317b544106069ea1dbef2e4ffd3cb1e71babd2f67a10c517f",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
     {
@@ -481,6 +481,13 @@
   "alpha": {
     "delay_hours": 24,
     "versions": [
+      {
+        "version": "2026.12.14.5",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.14.5/MODUMODU-update.zip",
+        "sha256": "af604bed0569e68317b544106069ea1dbef2e4ffd3cb1e71babd2f67a10c517f",
+        "published_at": 1797210605,
+        "ready_at": 1797297005
+      },
       {
         "version": "2026.12.14.3",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.14.3/MODUMODU-update.zip",

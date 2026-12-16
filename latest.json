@@ -501,14 +501,18 @@
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.16.18/MODUMODU-update.zip",
         "sha256": "54cc478e5771803bad4b14ab32fa1d794e8c60ce190baf5ab0a4b41c8ded002d",
         "published_at": 1797397496,
-        "ready_at": 1797483896
+        "ready_at": 1797483896,
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.16.17 오류 보고"
       },
       {
         "version": "2026.12.16.17",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.16.17/MODUMODU-update.zip",
         "sha256": "aaaadc50eaaaae08c2423ca7db3646231d911500197bd59c99f234fdde657e6a",
         "published_at": 1797395076,
-        "ready_at": 1797481476
+        "ready_at": 1797481476,
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.16.17 오류 보고"
       },
       {
         "version": "2026.12.16.12",

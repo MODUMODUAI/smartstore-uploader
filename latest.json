@@ -1,12 +1,30 @@
 {
-  "version": "2026.12.16.12",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.16.12/MODUMODU-update.zip",
+  "version": "2026.12.16.17",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.16.17/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "4db5eff990a84eae3e8dda9b84abd638cc3ea8d32b312cea9ce0e3d9122a4fa7",
+  "sha256": "d7800ed9315ada230557d1f02d231f21e9bb8898ab1e66088ce08cac3edde02e",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.16.17",
+      "title": "배송/가격·가격세트에서 판매자센터 로그인 정보 넣기, 화면 묶음 정리",
+      "items": [
+        "배송템플릿 맨 위와 가격세트 창에 로그인 정보(판매자센터 아이디·비밀번호) 칸이 생겼어요.",
+        "넣어 두면 주소록 가져오기·새 출고지 넣기 때 그 아이디로 바로 로그인해요.",
+        "배송템플릿 화면을 묶음별로 나눠 보기 쉽게 했어요."
+      ]
+    },
+    {
+      "version": "2026.12.16.17",
+      "title": "옥션·G마켓 주소록이 안 불러와질 때 이유와 할 일 안내",
+      "items": [
+        "옥션·G마켓 주소록 매칭 창은 열 때 ESM+ 에서 출고지·반품교환지를 자동으로 불러와요. 비어 있으면 이제 이유를 알려 줘요.",
+        "ESM API 시크릿키가 없으면 마켓관리에서 ESM 키 넣기 단추가 나와요. 마켓관리의 옥션·G마켓 계정에 ESM ID·판매자 아이디·ESM API 시크릿키를 넣고 창을 다시 열면 자동으로 불러와요.",
+        "키는 있는데 ESM+ 에 주소가 없으면 ESM+ 열기 단추로 ESM+ 를 열어 주소록·출하지를 만든 뒤 다시 열면 돼요."
+      ]
+    },
     {
       "version": "2026.12.16.10",
       "title": "배송/가격: 배송템플릿·가격세트 고르기, 새 주소 넣기",
@@ -145,23 +163,11 @@
       "items": [
         "상품관리 위쪽 보기에서 1000개씩을 고르면 한 화면에 상품 1000개를 볼 수 있어요. 고른 개수는 이 PC에 기억돼요."
       ]
-    },
-    {
-      "version": "2026.12.09.23",
-      "title": "상태 칸: 판매중은 정상, 판매중지는 품절로 봐요",
-      "items": [
-        "상품관리 위쪽 상태 칸에서 정상만을 고르면 등록상태가 판매중인 상품이, 품절만을 고르면 판매중지(품절·판매종료 포함)인 상품이 보여요. 내상품가져오기 상품도 함께 걸러져요."
-      ]
-    },
-    {
-      "version": "2026.12.09.12",
-      "title": "공급처 칸에서 내 마켓 이름으로 내상품 찾기",
-      "items": [
-        "상품관리 위쪽 공급처 칸을 열면 공급처 목록 아래에 내상품가져오기를 한 내 마켓 이름(예: 신일N위시웨이 (내상품 12개))이 있어요. 고르면 그 마켓에서 가져온 상품만 보여요."
-      ]
     }
   ],
   "news_seen": [
+    "#560ab465c5",
+    "#8064c5dcfc",
     "#862d27a1c0",
     "#39bd30ba11",
     "#bab188bcc7",
@@ -491,6 +497,13 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.16.17",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.16.17/MODUMODU-update.zip",
+        "sha256": "d7800ed9315ada230557d1f02d231f21e9bb8898ab1e66088ce08cac3edde02e",
+        "published_at": 1797395076,
+        "ready_at": 1797481476
+      },
+      {
         "version": "2026.12.16.12",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.16.12/MODUMODU-update.zip",
         "sha256": "4db5eff990a84eae3e8dda9b84abd638cc3ea8d32b312cea9ce0e3d9122a4fa7",
@@ -567,27 +580,6 @@
         "sha256": "bb091d8f851dd952e05d078e4ae7b0c28eb8d7683160275920ef377c1fa2f0f3",
         "published_at": 1797308544,
         "ready_at": 1797394944
-      },
-      {
-        "version": "2026.12.15.7",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.15.7/MODUMODU-update.zip",
-        "sha256": "21face9d87445ec527fd04aaf7391e020d8c5ee031a23f887c229c56e596a61f",
-        "published_at": 1797306556,
-        "ready_at": 1797392956
-      },
-      {
-        "version": "2026.12.15.6",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.15.6/MODUMODU-update.zip",
-        "sha256": "0407df5c8a28420ac32ef4b345b97dda792487ea4d9c83ee0c32344fe3454410",
-        "published_at": 1797304757,
-        "ready_at": 1797391157
-      },
-      {
-        "version": "2026.12.15.5",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.15.5/MODUMODU-update.zip",
-        "sha256": "7ac52706120da6b391bf309b6d7392ab3562a3995aa37a7faa6f93840b48d0f6",
-        "published_at": 1797299074,
-        "ready_at": 1797385474
       }
     ]
   }

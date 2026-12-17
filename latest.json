@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.17.21",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.21/MODUMODU-update.zip",
+  "version": "2026.12.17.23",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.23/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "12d9f38632e4f161cf24a47812e8cb6e84b1594412b58405c40cbf345431a619",
+  "sha256": "ef2760509c15b48b8728986ef5342f3d3d023c2ac8cfda2745ba636dbc83de02",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.17.23",
+      "title": "이미지바꾸기에서 대표이미지 번호 고르기",
+      "items": [
+        "이미지바꾸기 창 그림 칸 밑 대표이미지 번호 1~5를 누르면 그 이미지가 1번(대표)으로 옮겨져요. 상세 잘라 채우기로 넣은 이미지 중 좋은 것을 골라 대표로 쓰세요. 저장을 눌러야 반영돼요. 상세에서 잘라 만든 그림은 스마트스토어에만 대표로 올라가고, 쿠팡·11번가 등은 공급처 주소가 있는 그림만 받아서 주소 있는 다음 그림이 대표가 돼요."
+      ]
+    },
     {
       "version": "2026.12.17.19",
       "title": "상품표 모델명순 정렬",
@@ -155,17 +162,10 @@
         "한 공급처 상품을 담는 동안 다른 공급처에서 상품관리로 보내기를 누르면, 앞 공급처가 끝날 때까지 기다리지 않고 바로 같이 담아요. 같은 공급처를 또 누르면 예전처럼 앞 담기가 끝난 뒤 이어서 담아요.",
         "고도몰 공급처(리빙하임·삼항LED·머레이 등)도 한 곳이 오래 걸려도 다른 고도몰 공급처는 기다리지 않아요."
       ]
-    },
-    {
-      "version": "2026.12.10.19",
-      "title": "이미 담은 상품을 다시 담아도 가공한 내용이 지워지지 않아요",
-      "items": [
-        "상품담기 공급처 목록에서 이미 담은 상품을 다시 체크해 담으면, 예전엔 AI 상품명·태그·상세페이지·이미지가 공급처 원래 값으로 돌아갔어요. 이제 그 상품은 그대로 두고 \"이미 담은 상품이라 다시 담지 않았습니다\"라고 알려 줘요. 가격·품절을 새로 맞추려면 상품관리의 정보업데이트를 쓰세요.",
-        "여러 개를 담다 몇 개가 실패해도, 잘 담긴 상품의 경고 칸에 다른 상품의 실패 안내가 남지 않아요."
-      ]
     }
   ],
   "news_seen": [
+    "#8d49973ae7",
     "#6ca7cc7f01",
     "#dcbad7475f",
     "#d53e99397c",
@@ -499,6 +499,13 @@
   "alpha": {
     "delay_hours": 24,
     "versions": [
+      {
+        "version": "2026.12.17.23",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.23/MODUMODU-update.zip",
+        "sha256": "ef2760509c15b48b8728986ef5342f3d3d023c2ac8cfda2745ba636dbc83de02",
+        "published_at": 1797490744,
+        "ready_at": 1797577144
+      },
       {
         "version": "2026.12.17.21",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.21/MODUMODU-update.zip",

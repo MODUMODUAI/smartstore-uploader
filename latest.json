@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.16.31",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.16.31/MODUMODU-update.zip",
+  "version": "2026.12.17.13",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.13/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "00563987c8d7f36c68a2e63305afe23f7b1757ceb3f0d66b476c140a5630e21e",
+  "sha256": "fad28ef0d220c36b2b90e2e85e452b712b154294eb6bd9a147a2d2aa63bd6f65",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.17.13",
+      "title": "상품표 상품명 칸에서 지운 낱말이 다시 살아나지 않아요",
+      "items": [
+        "상품표 상품명 칸에서 낱말을 지운 뒤 표가 다시 그려져도(스크롤·같이쓰기 등) 지운 낱말이 다시 살아나지 않아요."
+      ]
+    },
     {
       "version": "2026.12.16.31",
       "title": "휴지통 창 정돈, 30일 보관 안내",
@@ -156,17 +163,10 @@
         "상품명바꾸기·AI상품명·AI원클릭의 월간검색어 기반은 이제 월간검색어로 뼈대를 만들고, 상세페이지(글·이미지 속 글자)에서 확인한 용량·크기·출력 같은 수치나 저소음·타이머 같은 기능을 1~3개 함께 넣어요.",
         "상품명 속 수치가 원상품명과 다르면 상세페이지에 적힌 값으로 바로잡아요. 상세페이지에 없는 수치·기능은 넣지 않아요. 카테고리 기반·원상품명 기반은 예전 그대로예요."
       ]
-    },
-    {
-      "version": "2026.12.09.23",
-      "title": "AI카테고리 버튼, AI원클릭도 카테고리부터",
-      "items": [
-        "상품관리 AI 줄 AI상품명 바로 앞에 AI카테고리가 생겼어요. 상품을 고르고 누르면 상품마다 상품명 전체로 네이버쇼핑을 검색해(카테고리바꾸기에서 여러 상품을 고를 때와 같은 방법) 찾은 카테고리를 바로 넣어요. 뒤에서 하고 진행은 '작업상태' 칸에 나와요. 안 맞을 수 있는 카테고리는 넣지 않고 작업기록에 이유를 남겨요.",
-        "AI원클릭도 상품명·태그·속성을 만들기 전에 같은 방법으로 카테고리부터 찾아 넣어요. 손으로 고른 카테고리와 마켓에 이미 등록된 상품의 카테고리는 그대로 둬요."
-      ]
     }
   ],
   "news_seen": [
+    "#dcbad7475f",
     "#d53e99397c",
     "#560ab465c5",
     "#8064c5dcfc",
@@ -499,6 +499,13 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.17.13",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.13/MODUMODU-update.zip",
+        "sha256": "fad28ef0d220c36b2b90e2e85e452b712b154294eb6bd9a147a2d2aa63bd6f65",
+        "published_at": 1797474424,
+        "ready_at": 1797560824
+      },
+      {
         "version": "2026.12.16.31",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.16.31/MODUMODU-update.zip",
         "sha256": "00563987c8d7f36c68a2e63305afe23f7b1757ceb3f0d66b476c140a5630e21e",
@@ -550,56 +557,6 @@
         "sha256": "93a0421b51ea8b185dbb50faaed4de42182ea0bb328d9f2655646ce20563e11b",
         "published_at": 1797384622,
         "ready_at": 1797471022
-      },
-      {
-        "version": "2026.12.16.9",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.16.9/MODUMODU-update.zip",
-        "sha256": "336095d135236103560a42c608fad68de2c6905b991858946f1d3b9d0d26a0e3",
-        "published_at": 1797384039,
-        "ready_at": 1797470439,
-        "blocked": true,
-        "auto_hold": "테스트용 2026.12.16.3 오류 보고"
-      },
-      {
-        "version": "2026.12.16.6",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.16.6/MODUMODU-update.zip",
-        "sha256": "07769b3f734a2dab308909d912101e2cfbc3f83d172e416b38bb3a533572bbf4",
-        "published_at": 1797381740,
-        "ready_at": 1797468140,
-        "blocked": true,
-        "auto_hold": "테스트용 2026.12.16.3 오류 보고"
-      },
-      {
-        "version": "2026.12.16.3",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.16.3/MODUMODU-update.zip",
-        "sha256": "ff8026be2eacd3b4db753baf6d860ccbbbc6c8403e6bc3a95469e4fb565e0be3",
-        "published_at": 1797378325,
-        "ready_at": 1797464725,
-        "blocked": true,
-        "auto_hold": "테스트용 2026.12.16.3 오류 보고"
-      },
-      {
-        "version": "2026.12.15.15",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.15.15/MODUMODU-update.zip",
-        "sha256": "950e9e908d4122ae4acc004941662a3cc4b43f6f8fd5f568edbe7c1da1e82407",
-        "published_at": 1797374749,
-        "ready_at": 1797461149
-      },
-      {
-        "version": "2026.12.15.13",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.15.13/MODUMODU-update.zip",
-        "sha256": "c413b30e299f01d6c3f90a06cf3c833a458a99724b557f743b585800fbd41ee8",
-        "published_at": 1797332758,
-        "ready_at": 1797419158,
-        "blocked": true,
-        "auto_hold": "테스트용 2026.12.15.13 오류 보고"
-      },
-      {
-        "version": "2026.12.15.12",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.15.12/MODUMODU-update.zip",
-        "sha256": "d872bef7c22b7080a593b023b986ce398f5eacd565a9cc2dbd1e70f285270f9e",
-        "published_at": 1797330913,
-        "ready_at": 1797417313
       }
     ]
   }

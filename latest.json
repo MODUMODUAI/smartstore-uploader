@@ -510,7 +510,9 @@
         "sha256": "1756e973ba97e7bd135b56d8ad4c04b561b8cb08eaefa38bed4731fbaa4f4479",
         "published_at": 1797508044,
         "ready_at": 1797594444,
-        "files_sha256": "0f50079c76873c5ed051ed423dcd194484924df6f45132f52ad74e2d9b4dfb90"
+        "files_sha256": "0f50079c76873c5ed051ed423dcd194484924df6f45132f52ad74e2d9b4dfb90",
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.17.41 오류 보고"
       },
       {
         "version": "2026.12.17.36",

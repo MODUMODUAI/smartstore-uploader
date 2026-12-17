@@ -1,12 +1,27 @@
 {
-  "version": "2026.12.17.13",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.13/MODUMODU-update.zip",
+  "version": "2026.12.17.19",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.19/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "1c43a05c31bd678ac722a5dd56747d988491aaf67af7875a381da6fee645c8e8",
+  "sha256": "130270ca35ac387497689c888962df68f42af208af477b6da6576e1fbb67f9ff",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.17.19",
+      "title": "상품표 모델명순 정렬",
+      "items": [
+        "상품관리 표의 모델명 머리글을 누르면 모델명순으로 정렬돼요. 처음 누르면 가나다·숫자순이고 모델명이 빈 상품은 맨 뒤에 모여요. 한 번 더 누르면 반대로 정렬돼요."
+      ]
+    },
+    {
+      "version": "2026.12.17.19",
+      "title": "여러 상품 카테고리바꾸기 창이 다시 떠요",
+      "items": [
+        "상품을 2개 이상 체크하고 카테고리바꾸기를 누르면 예전처럼 카테고리바꾸기 창이 떠요. 상품마다 상품명 전체로 네이버쇼핑을 검색해 찾은 카테고리를 표로 보여 주고, 확인한 뒤 상품마다 찾은 카테고리로 저장을 누르면 한 번에 저장돼요.",
+        "표에서 상품마다 다른 카테고리를 고를 수 있고, 아래에서 검색해 모두 같은 카테고리로 넣을 수도 있어요."
+      ]
+    },
     {
       "version": "2026.12.17.13",
       "title": "상품표 상품명 칸에서 지운 낱말이 다시 살아나지 않아요",
@@ -148,24 +163,10 @@
         "상품담기 공급처 목록에서 이미 담은 상품을 다시 체크해 담으면, 예전엔 AI 상품명·태그·상세페이지·이미지가 공급처 원래 값으로 돌아갔어요. 이제 그 상품은 그대로 두고 \"이미 담은 상품이라 다시 담지 않았습니다\"라고 알려 줘요. 가격·품절을 새로 맞추려면 상품관리의 정보업데이트를 쓰세요.",
         "여러 개를 담다 몇 개가 실패해도, 잘 담긴 상품의 경고 칸에 다른 상품의 실패 안내가 남지 않아요."
       ]
-    },
-    {
-      "version": "2026.12.09.28",
-      "title": "손으로 고친 모델명·상품명이 되돌아가지 않아요",
-      "items": [
-        "상품표에서 모델명·상품명 칸을 고치고 곧바로 상품명바꾸기를 누르거나 다른 상품을 골라도, 고친 값이 바로 저장돼요. 예전엔 가끔 원래 값으로 돌아갔어요."
-      ]
-    },
-    {
-      "version": "2026.12.09.25",
-      "title": "월간검색어 상품명에 상세페이지 정보도 넣어요",
-      "items": [
-        "상품명바꾸기·AI상품명·AI원클릭의 월간검색어 기반은 이제 월간검색어로 뼈대를 만들고, 상세페이지(글·이미지 속 글자)에서 확인한 용량·크기·출력 같은 수치나 저소음·타이머 같은 기능을 1~3개 함께 넣어요.",
-        "상품명 속 수치가 원상품명과 다르면 상세페이지에 적힌 값으로 바로잡아요. 상세페이지에 없는 수치·기능은 넣지 않아요. 카테고리 기반·원상품명 기반은 예전 그대로예요."
-      ]
     }
   ],
   "news_seen": [
+    "#6ca7cc7f01",
     "#dcbad7475f",
     "#d53e99397c",
     "#560ab465c5",
@@ -173,7 +174,7 @@
     "#862d27a1c0",
     "#39bd30ba11",
     "#bab188bcc7",
-    "#358d74aa9e",
+    "#6321957a4f",
     "#5d97d2e7e7",
     "#a5289ef64f",
     "#257fa8a860",
@@ -499,6 +500,13 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.17.19",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.19/MODUMODU-update.zip",
+        "sha256": "130270ca35ac387497689c888962df68f42af208af477b6da6576e1fbb67f9ff",
+        "published_at": 1797485206,
+        "ready_at": 1797571606
+      },
+      {
         "version": "2026.12.17.13",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.13/MODUMODU-update.zip",
         "sha256": "1c43a05c31bd678ac722a5dd56747d988491aaf67af7875a381da6fee645c8e8",
@@ -550,13 +558,6 @@
         "sha256": "4db5eff990a84eae3e8dda9b84abd638cc3ea8d32b312cea9ce0e3d9122a4fa7",
         "published_at": 1797390675,
         "ready_at": 1797477075
-      },
-      {
-        "version": "2026.12.16.10",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.16.10/MODUMODU-update.zip",
-        "sha256": "93a0421b51ea8b185dbb50faaed4de42182ea0bb328d9f2655646ce20563e11b",
-        "published_at": 1797384622,
-        "ready_at": 1797471022
       }
     ]
   }

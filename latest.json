@@ -1,12 +1,27 @@
 {
-  "version": "2026.12.17.36",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.36/MODUMODU-update.zip",
+  "version": "2026.12.17.41",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.41/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "c47c29e3580da616f8e0efb0db01e4f4e0d074de394fd6e64702494421c2d683",
+  "sha256": "1756e973ba97e7bd135b56d8ad4c04b561b8cb08eaefa38bed4731fbaa4f4479",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.17.41",
+      "title": "상품검색한 낱말이 상품표에 색으로 보여요",
+      "items": [
+        "상품관리 위쪽 상품검색으로 찾으면, 결과 줄의 상품명·카테고리·판매자코드·모델명·브랜드·제조사 칸에서 찾은 낱말이 노란색으로 칠해져요. 검색 칸을 비우면 색도 사라져요."
+      ]
+    },
+    {
+      "version": "2026.12.17.41",
+      "title": "이미지바꾸기에서 '대표로'를 누르면 그 그림이 1번(목록이미지)이 돼요",
+      "items": [
+        "상품 1개 이미지바꾸기 창에서 2번 뒤 그림의 대표로를 누르면 그 그림이 1번 자리로 옮겨지고 대표가 돼요. 나머지 순서는 그대로예요. 저장을 눌러야 저장돼요.",
+        "아래 번호 목록에서 줄을 끌어 놓아도 순서가 바뀌어요."
+      ]
+    },
     {
       "version": "2026.12.17.36",
       "title": "상품검색 칸을 비우면 검색이 바로 풀려요",
@@ -149,24 +164,12 @@
       "items": [
         "상품관리에서 원본상품을 골라 정보업데이트(전체)를 누르면 원본의 상세페이지가 새로 채워지고, 그 원본에서 보낸 마켓상품 가운데 상세를 손대지 않은 것에도 같은 상세페이지가 들어가요. 마켓상품에서 직접 고친 상세, 이름·가격·등록 상태는 그대로예요."
       ]
-    },
-    {
-      "version": "2026.12.10.49",
-      "title": "신우 상품은 상세페이지에 상세 사진이 들어가요",
-      "items": [
-        "상품담기에서 신우 상품을 담으면, 예전에는 상세페이지에 공급처 A/S·배송·반품 안내 글만 들어가고 상세 사진은 대표 사진 맨 뒤로 들어갔어요. 이제 상세 사진만 상세페이지로 담아요. 새로 담는 상품부터 적용돼요."
-      ]
-    },
-    {
-      "version": "2026.12.10.45",
-      "title": "삼항LED 같은 고도몰 공급처도 상세 사진을 함께 담아요",
-      "items": [
-        "상품담기에서 삼항LED처럼 보통 고도몰 공급처 상품을 담으면, 예전에는 대표 사진과 상세페이지 사진이 저장되지 않고 공급처 주소로만 남았어요. 이제 대표 사진과 상세페이지 사진을 함께 내려받아 저장해요. 새로 담는 상품부터 적용돼요."
-      ]
     }
   ],
   "news_seen": [
+    "#eca366e40b",
     "#71609c62da",
+    "#d7ef89631b",
     "#f44c5aac50",
     "#6ca7cc7f01",
     "#dcbad7475f",
@@ -502,6 +505,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.17.41",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.41/MODUMODU-update.zip",
+        "sha256": "1756e973ba97e7bd135b56d8ad4c04b561b8cb08eaefa38bed4731fbaa4f4479",
+        "published_at": 1797508044,
+        "ready_at": 1797594444,
+        "files_sha256": "0f50079c76873c5ed051ed423dcd194484924df6f45132f52ad74e2d9b4dfb90"
+      },
+      {
         "version": "2026.12.17.36",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.36/MODUMODU-update.zip",
         "sha256": "c47c29e3580da616f8e0efb0db01e4f4e0d074de394fd6e64702494421c2d683",
@@ -584,14 +595,11 @@
         "sha256": "ef894c62dd49ead9653af80c55f4dcc3c27f9f2821bba24cb346ebbbc082cc2a",
         "published_at": 1797421360,
         "ready_at": 1797507760
-      },
-      {
-        "version": "2026.12.16.27",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.16.27/MODUMODU-update.zip",
-        "sha256": "26bb7fc26d36a6916e43cf61709c4348aa2ec5e6ccee6f44e907a057850c4c27",
-        "published_at": 1797411278,
-        "ready_at": 1797497678
       }
     ]
+  },
+  "files_for": {
+    "version": "2026.12.17.41",
+    "sha256": "0f50079c76873c5ed051ed423dcd194484924df6f45132f52ad74e2d9b4dfb90"
   }
 }

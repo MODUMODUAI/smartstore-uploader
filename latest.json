@@ -1,12 +1,28 @@
 {
-  "version": "2026.12.17.41",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.41/MODUMODU-update.zip",
+  "version": "2026.12.17.43",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.43/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "1756e973ba97e7bd135b56d8ad4c04b561b8cb08eaefa38bed4731fbaa4f4479",
+  "sha256": "91e5ba18ddc0e4c363208b461b9eea28a78b9fbdf5e0d58e5ae8264c2226c3d3",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.17.43",
+      "title": "AI상품명·AI원클릭에 '상세페이지읽기' 상품명이 생겼어요",
+      "items": [
+        "AI상품명이나 AI원클릭을 누르면 나오는 창에서 3. 상세페이지읽기를 고르고(처음엔 이미 골라져 있어요) 시작을 누르세요. 상세페이지 위쪽의 가장 큰 글자(상품명)와 고객이 보고 고르는 특징(기능·소재·크기·용도)을 읽어 상품명을 만들어요. 상세페이지에 없는 말은 넣지 않아요.",
+        "바로 아래 상세페이지읽기 단어 수에서 9~15단어를 고를 수 있어요. 고른 값은 다음에도 기억해요.",
+        "이 창에서 카테고리 기반은 뺐어요. 월간검색어 기반·원상품명 기반은 예전 그대로예요. 브랜드·고유상품명·등록금지키워드 빼기는 다른 기반과 똑같아요."
+      ]
+    },
+    {
+      "version": "2026.12.17.43",
+      "title": "월간검색어 기반 상품명이 이전 상품명에 끌려가지 않아요",
+      "items": [
+        "원상품명 기반 등으로 한 번 바꾼 뒤 월간검색어 기반으로 다시 만들면, 바로 전 상품명이 아니라 도매처 원본 상품명 + 월간검색어 + 상세페이지 정보로 새로 만들어요."
+      ]
+    },
     {
       "version": "2026.12.17.41",
       "title": "상품검색한 낱말이 상품표에 색으로 보여요",
@@ -150,23 +166,11 @@
       "items": [
         "AI상품명을 돌리는 동안 뒤에서 공급처 정보를 읽던 작업이 공급처 로그인 창(Chrome)을 갑자기 띄우던 것을 막았어요. 그동안은 화면에 안 보이는 로그인만 해 보고, 안 되면 다음에 다시 해요. 직접 누른 공급처로그인은 예전처럼 창이 열려요."
       ]
-    },
-    {
-      "version": "2026.12.10.49",
-      "title": "삼항LED·룸앤오피스·리빙하임 상세페이지가 제대로 들어가요",
-      "items": [
-        "상품담기에서 삼항LED·룸앤오피스·리빙하임 같은 고도몰 공급처 상품을 담으면, 예전에는 상세페이지 자리에 상품명·SNS 공유·가격 칸이 들어가고 진짜 상세 사진은 빠졌어요. 이제 공급처의 상세 칸 사진이 상세페이지로 들어가요. 이미 담은 상품은 정보업데이트(전체)를 누르면 채워져요."
-      ]
-    },
-    {
-      "version": "2026.12.10.49",
-      "title": "정보업데이트를 하면 이미 보낸 마켓상품의 상세페이지도 채워져요",
-      "items": [
-        "상품관리에서 원본상품을 골라 정보업데이트(전체)를 누르면 원본의 상세페이지가 새로 채워지고, 그 원본에서 보낸 마켓상품 가운데 상세를 손대지 않은 것에도 같은 상세페이지가 들어가요. 마켓상품에서 직접 고친 상세, 이름·가격·등록 상태는 그대로예요."
-      ]
     }
   ],
   "news_seen": [
+    "#aeb7e2b783",
+    "#b1b5a77dcb",
     "#eca366e40b",
     "#71609c62da",
     "#d7ef89631b",
@@ -505,6 +509,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.17.43",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.43/MODUMODU-update.zip",
+        "sha256": "91e5ba18ddc0e4c363208b461b9eea28a78b9fbdf5e0d58e5ae8264c2226c3d3",
+        "published_at": 1797524193,
+        "ready_at": 1797610593,
+        "files_sha256": "46f2cf6d77c3967cb20921078f18b7395f642770ffd3c54a83ac149679c6fecf"
+      },
+      {
         "version": "2026.12.17.41",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.41/MODUMODU-update.zip",
         "sha256": "1756e973ba97e7bd135b56d8ad4c04b561b8cb08eaefa38bed4731fbaa4f4479",
@@ -601,7 +613,7 @@
     ]
   },
   "files_for": {
-    "version": "2026.12.17.41",
-    "sha256": "0f50079c76873c5ed051ed423dcd194484924df6f45132f52ad74e2d9b4dfb90"
+    "version": "2026.12.17.43",
+    "sha256": "46f2cf6d77c3967cb20921078f18b7395f642770ffd3c54a83ac149679c6fecf"
   }
 }

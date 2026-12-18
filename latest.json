@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.18.8",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.18.8/MODUMODU-update.zip",
+  "version": "2026.12.18.10",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.18.10/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "a180558888d9b4b71be7838fa6fbb17c8514856e528b8129e21d0f1d49c308bf",
+  "sha256": "982c5448cb3700b68777bb2468a49b0f6e7a1a9c87202d416a72bad2aed1808e",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
     {
@@ -509,6 +509,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.18.10",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.18.10/MODUMODU-update.zip",
+        "sha256": "982c5448cb3700b68777bb2468a49b0f6e7a1a9c87202d416a72bad2aed1808e",
+        "published_at": 1797561079,
+        "ready_at": 1797647479,
+        "files_sha256": "2ad45ba1621d2f9aec8123e9d58cca07a6939e5a1229c1e9afdcfe17493974b8"
+      },
+      {
         "version": "2026.12.18.8",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.18.8/MODUMODU-update.zip",
         "sha256": "a180558888d9b4b71be7838fa6fbb17c8514856e528b8129e21d0f1d49c308bf",
@@ -613,18 +621,11 @@
         "sha256": "1c43a05c31bd678ac722a5dd56747d988491aaf67af7875a381da6fee645c8e8",
         "published_at": 1797474424,
         "ready_at": 1797560824
-      },
-      {
-        "version": "2026.12.16.31",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.16.31/MODUMODU-update.zip",
-        "sha256": "00563987c8d7f36c68a2e63305afe23f7b1757ceb3f0d66b476c140a5630e21e",
-        "published_at": 1797450828,
-        "ready_at": 1797537228
       }
     ]
   },
   "files_for": {
-    "version": "2026.12.18.8",
-    "sha256": "2b29a57fa43d1b5860bfbc51e3b81e90a0deaca1134a657d03f0f40fd5eadc3e"
+    "version": "2026.12.18.10",
+    "sha256": "2ad45ba1621d2f9aec8123e9d58cca07a6939e5a1229c1e9afdcfe17493974b8"
   }
 }

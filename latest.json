@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.18.10",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.18.10/MODUMODU-update.zip",
+  "version": "2026.12.18.23",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.18.23/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "982c5448cb3700b68777bb2468a49b0f6e7a1a9c87202d416a72bad2aed1808e",
+  "sha256": "928da164f2763ed817a8b0eba6a070e4f7f823c2f0bff4ffa4338ea18b86685d",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.18.23",
+      "title": "상품표 '옵션' 칸에서 옵션과 추가옵션을 따로 보여 줘요",
+      "items": [
+        "모델명 오른쪽 옵션 칸에 ○/✕ 가 두 개예요. 왼쪽은 옵션, 오른쪽은 추가옵션(추가상품)이에요."
+      ]
+    },
     {
       "version": "2026.12.17.43",
       "title": "AI상품명·AI원클릭에 '상세페이지읽기' 상품명이 생겼어요",
@@ -159,16 +166,10 @@
       "items": [
         "상품등록·상품담기·AI 작업 중에 뒤에서 공급처 정보를 읽던 작업이 공급처 같은 공급처 로그인 창(Chrome)을 띄우던 것을 막았어요. 뒤에서는 화면에 안 보이는 로그인만 해 보고, 안 되면 다음에 다시 해요. 창으로 로그인하려면 공급처관리에서 공급처로그인을 누르세요."
       ]
-    },
-    {
-      "version": "2026.12.11.3",
-      "title": "AI상품명 중에 공급처 로그인 창이 뜨지 않아요",
-      "items": [
-        "AI상품명을 돌리는 동안 뒤에서 공급처 정보를 읽던 작업이 공급처 로그인 창(Chrome)을 갑자기 띄우던 것을 막았어요. 그동안은 화면에 안 보이는 로그인만 해 보고, 안 되면 다음에 다시 해요. 직접 누른 공급처로그인은 예전처럼 창이 열려요."
-      ]
     }
   ],
   "news_seen": [
+    "#3389c1e907",
     "#aeb7e2b783",
     "#b1b5a77dcb",
     "#eca366e40b",
@@ -509,6 +510,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.18.23",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.18.23/MODUMODU-update.zip",
+        "sha256": "928da164f2763ed817a8b0eba6a070e4f7f823c2f0bff4ffa4338ea18b86685d",
+        "published_at": 1797577090,
+        "ready_at": 1797663490,
+        "files_sha256": "0b1068ab4ec5c143824710b6ecab4a3556e47e430c68a1c1096bd20490156183"
+      },
+      {
         "version": "2026.12.18.10",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.18.10/MODUMODU-update.zip",
         "sha256": "982c5448cb3700b68777bb2468a49b0f6e7a1a9c87202d416a72bad2aed1808e",
@@ -600,32 +609,11 @@
         "sha256": "12d9f38632e4f161cf24a47812e8cb6e84b1594412b58405c40cbf345431a619",
         "published_at": 1797488339,
         "ready_at": 1797574739
-      },
-      {
-        "version": "2026.12.17.20",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.20/MODUMODU-update.zip",
-        "sha256": "04e0d516111222fbfa263747ff8165c2d5b93621e1dad2f6c0e826b99fc3151f",
-        "published_at": 1797486929,
-        "ready_at": 1797573329
-      },
-      {
-        "version": "2026.12.17.19",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.19/MODUMODU-update.zip",
-        "sha256": "130270ca35ac387497689c888962df68f42af208af477b6da6576e1fbb67f9ff",
-        "published_at": 1797485206,
-        "ready_at": 1797571606
-      },
-      {
-        "version": "2026.12.17.13",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.17.13/MODUMODU-update.zip",
-        "sha256": "1c43a05c31bd678ac722a5dd56747d988491aaf67af7875a381da6fee645c8e8",
-        "published_at": 1797474424,
-        "ready_at": 1797560824
       }
     ]
   },
   "files_for": {
-    "version": "2026.12.18.10",
-    "sha256": "2ad45ba1621d2f9aec8123e9d58cca07a6939e5a1229c1e9afdcfe17493974b8"
+    "version": "2026.12.18.23",
+    "sha256": "0b1068ab4ec5c143824710b6ecab4a3556e47e430c68a1c1096bd20490156183"
   }
 }

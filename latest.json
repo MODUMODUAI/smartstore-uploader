@@ -516,7 +516,9 @@
         "sha256": "2ec4cc871c5461be267e5d9860a53d26ea826e220924219b9821745bb077d441",
         "published_at": 1797744415,
         "ready_at": 1797830815,
-        "files_sha256": "aeefac8363c581e057f9785ebc4d6936a6449f12a8ef23256ae850bab3415d60"
+        "files_sha256": "aeefac8363c581e057f9785ebc4d6936a6449f12a8ef23256ae850bab3415d60",
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.20.1 오류 보고"
       },
       {
         "version": "2026.12.19.1",

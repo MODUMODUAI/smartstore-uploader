@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.20.6",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.20.6/MODUMODU-update.zip",
+  "version": "2026.12.21.9",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.21.9/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "c4133169b4565afa6ca6679b4559cb401f10c99bbb605393698dcf304dae4414",
+  "sha256": "7f18dfcfe06e5d4ea162360223ac7e78fdc83a32d496ed194bb04f157d3a4faa",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
     {
@@ -511,12 +511,22 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.21.9",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.21.9/MODUMODU-update.zip",
+        "sha256": "7f18dfcfe06e5d4ea162360223ac7e78fdc83a32d496ed194bb04f157d3a4faa",
+        "published_at": 1797830788,
+        "ready_at": 1797917188,
+        "files_sha256": "21d6f973b39838423891683c05db1dbb2e7d87f69c6c44945b6e5923c3243543"
+      },
+      {
         "version": "2026.12.20.6",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.20.6/MODUMODU-update.zip",
         "sha256": "c4133169b4565afa6ca6679b4559cb401f10c99bbb605393698dcf304dae4414",
         "published_at": 1797782040,
         "ready_at": 1797868440,
-        "files_sha256": "1060d97d2f11134b61fe852f79f0a65e51ee263f8f007288e5c379bc99aaa140"
+        "files_sha256": "1060d97d2f11134b61fe852f79f0a65e51ee263f8f007288e5c379bc99aaa140",
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.20.6 오류 보고"
       },
       {
         "version": "2026.12.20.1",
@@ -539,7 +549,7 @@
     ]
   },
   "files_for": {
-    "version": "2026.12.20.6",
-    "sha256": "1060d97d2f11134b61fe852f79f0a65e51ee263f8f007288e5c379bc99aaa140"
+    "version": "2026.12.21.9",
+    "sha256": "21d6f973b39838423891683c05db1dbb2e7d87f69c6c44945b6e5923c3243543"
   }
 }

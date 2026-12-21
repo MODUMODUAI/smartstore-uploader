@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.21.14",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.21.14/MODUMODU-update.zip",
+  "version": "2026.12.21.17",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.21.17/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "3bd29c73fddb9078725a0842181f3e604452495113c01d48a8fd792614ac3105",
+  "sha256": "d7caf8570bfd2c0beeca58f1a0ab878d023baf6b3c5c9c66e20736ccc6e58f17",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
     {
@@ -511,12 +511,22 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.21.17",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.21.17/MODUMODU-update.zip",
+        "sha256": "d7caf8570bfd2c0beeca58f1a0ab878d023baf6b3c5c9c66e20736ccc6e58f17",
+        "published_at": 1797882425,
+        "ready_at": 1797968825,
+        "files_sha256": "a06b8a8eb5e4bc1325b469e085c8a24e2ac98c58dd83f4954e3e35db27732444"
+      },
+      {
         "version": "2026.12.21.14",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.21.14/MODUMODU-update.zip",
         "sha256": "3bd29c73fddb9078725a0842181f3e604452495113c01d48a8fd792614ac3105",
         "published_at": 1797844489,
         "ready_at": 1797930889,
-        "files_sha256": "fc24a8160e6a366e2bb0712c61f735747e1153a0390648536fc70340137484fd"
+        "files_sha256": "fc24a8160e6a366e2bb0712c61f735747e1153a0390648536fc70340137484fd",
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.21.14 오류 보고"
       },
       {
         "version": "2026.12.21.9",
@@ -559,7 +569,7 @@
     ]
   },
   "files_for": {
-    "version": "2026.12.21.14",
-    "sha256": "fc24a8160e6a366e2bb0712c61f735747e1153a0390648536fc70340137484fd"
+    "version": "2026.12.21.17",
+    "sha256": "a06b8a8eb5e4bc1325b469e085c8a24e2ac98c58dd83f4954e3e35db27732444"
   }
 }

@@ -1,12 +1,56 @@
 {
-  "version": "2026.12.22.9",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.22.9/MODUMODU-update.zip",
+  "version": "2026.12.23.5",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.23.5/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "a6e7a42e1e24754bd7c4eb8d3bc10b6746cffd57ac7553dfec8b64805f25ff6d",
+  "sha256": "74712d0555325ec91dce51d848f6245973c8e42659b819509d070fc596c74b52",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.23.5",
+      "title": "배송/가격을 누르면 바로 배송템플릿이 열려요",
+      "items": [
+        "가격세트(마진)는 배송템플릿의 마진율 별도 계산을 체크하면 나와요. 저장된 가격세트는 그대로예요.",
+        "판매자센터 로그인 정보 칸과 가격세트 창의 새 주소 줄은 없앴어요. 새 주소는 판매자센터에서 넣고 배송템플릿의 가져오기를 누르면 가격세트 창에도 나와요."
+      ]
+    },
+    {
+      "version": "2026.12.23.5",
+      "title": "왼쪽 메뉴 아래에 '이번 달 사용량'이 생겼어요",
+      "items": [
+        "담기·AI·등록·주문 수를 바로 볼 수 있어요. 누르면 지난달 이맘때와 비교한 숫자와 최근 30일 막대가 나와요."
+      ]
+    },
+    {
+      "version": "2026.12.23.5",
+      "title": "공급처가 막히면 매일 먼저 알려 줘요",
+      "items": [
+        "매일 아침 7시 30분이 지나면, 프로그램이 한가할 때 공급처마다 담아 둔 상품 하나를 읽어 봐요. 로그인·가격·상세페이지가 안 읽히면 화면 위쪽에 막힌 공급처와 이유가 나와요. 상품은 바꾸지 않아요.",
+        "공급처 메뉴 위쪽 매일 점검을 누르면 공급처마다 결과를 보고, 지금 확인을 누르거나 시각을 바꾸거나 끌 수 있어요."
+      ]
+    },
+    {
+      "version": "2026.12.23.5",
+      "title": "작업상태 칸에 마켓별 진행률이 나와요",
+      "items": [
+        "마켓으로 보내기·상품등록·상품정보 업데이트를 하면 작업상태 칸 오른쪽에 마켓마다 한 줄씩 나와요. 끝난 만큼 줄이 차오르고, 멈추거나 실패하면 바로 밑에 이유가 나와요. 다 봤으면 ×를 눌러 치우세요."
+      ]
+    },
+    {
+      "version": "2026.12.23.5",
+      "title": "배송템플릿 화면 묶음 정리",
+      "items": [
+        "배송템플릿 화면을 묶음별로 나눠 보기 쉽게 했어요."
+      ]
+    },
+    {
+      "version": "2026.12.23.5",
+      "title": "가격세트 마켓 계정에 스마트스토어만 보여요",
+      "items": [
+        "왼쪽에서 스마트스토어 마켓을 고른 채 가격세트를 만들면 마켓 계정에 스마트스토어 계정만 보여요."
+      ]
+    },
     {
       "version": "2026.12.22.9",
       "title": "테스트용에서도 상품명·태그·속성 AI를 직접 골라요",
@@ -110,65 +154,18 @@
         "상품을 2개 이상 체크하고 카테고리바꾸기를 누르면 예전처럼 카테고리바꾸기 창이 떠요. 상품마다 상품명 전체로 네이버쇼핑을 검색해 찾은 카테고리를 표로 보여 주고, 확인한 뒤 상품마다 찾은 카테고리로 저장을 누르면 한 번에 저장돼요.",
         "표에서 상품마다 다른 카테고리를 고를 수 있고, 아래에서 검색해 모두 같은 카테고리로 넣을 수도 있어요."
       ]
-    },
-    {
-      "version": "2026.12.17.13",
-      "title": "상품표 상품명 칸에서 지운 낱말이 다시 살아나지 않아요",
-      "items": [
-        "상품표 상품명 칸에서 낱말을 지운 뒤 표가 다시 그려져도(스크롤·같이쓰기 등) 지운 낱말이 다시 살아나지 않아요."
-      ]
-    },
-    {
-      "version": "2026.12.16.31",
-      "title": "휴지통 창 정돈, 30일 보관 안내",
-      "items": [
-        "휴지통 창을 다른 창처럼 정돈했어요.",
-        "선택삭제 확인 창에 휴지통 30일 보관 안내가 나와요."
-      ]
-    },
-    {
-      "version": "2026.12.16.17",
-      "title": "배송/가격·가격세트에서 판매자센터 로그인 정보 넣기, 화면 묶음 정리",
-      "items": [
-        "배송템플릿 맨 위와 가격세트 창에 로그인 정보(판매자센터 아이디·비밀번호) 칸이 생겼어요.",
-        "넣어 두면 주소록 가져오기·새 출고지 넣기 때 그 아이디로 바로 로그인해요.",
-        "배송템플릿 화면을 묶음별로 나눠 보기 쉽게 했어요."
-      ]
-    },
-    {
-      "version": "2026.12.16.17",
-      "title": "옥션·G마켓 주소록이 안 불러와질 때 이유와 할 일 안내",
-      "items": [
-        "옥션·G마켓 주소록 매칭 창은 열 때 ESM+ 에서 출고지·반품교환지를 자동으로 불러와요. 비어 있으면 이제 이유를 알려 줘요.",
-        "ESM API 시크릿키가 없으면 마켓관리에서 ESM 키 넣기 단추가 나와요. 마켓관리의 옥션·G마켓 계정에 ESM ID·판매자 아이디·ESM API 시크릿키를 넣고 창을 다시 열면 자동으로 불러와요.",
-        "키는 있는데 ESM+ 에 주소가 없으면 ESM+ 열기 단추로 ESM+ 를 열어 주소록·출하지를 만든 뒤 다시 열면 돼요."
-      ]
-    },
-    {
-      "version": "2026.12.16.10",
-      "title": "배송/가격: 배송템플릿·가격세트 고르기, 새 주소 넣기",
-      "items": [
-        "배송/가격을 누르면 먼저 고르는 창이 떠요. 배송템플릿은 공급사 판매가격 그대로 등록(배송 정보만 정함), 가격세트는 마진을 정해서 판매가를 만들어 등록해요.",
-        "스마트스토어 가격세트 창 출고지·반품지 아래 ＋ 새 출고지·반품지 넣기를 누르면 판매자센터 배송정보 관리가 열려요. 주소록에 넣고 돌아오면 바로 새로 불러와요. (네이버는 프로그램이 주소를 직접 넣는 것을 막아 두어서 판매자센터에서 넣어요.)",
-        "왼쪽에서 스마트스토어 마켓을 고른 채 가격세트를 만들면 마켓 계정에 스마트스토어 계정만 보여요."
-      ]
-    },
-    {
-      "version": "2026.12.16.6",
-      "title": "AI태그가 훨씬 빨라졌어요 · AI원클릭에 태그 다시 들어감",
-      "items": [
-        "AI태그는 이제 AI가 상품 정보를 보고 바로 10개를 써요. 네이버 태그사전에 여러 번 묻지 않아서 상품 1개 약 24초 → 약 4초, 24개 약 2분 → 약 8초예요 (시험 기준).",
-        "AI원클릭도 상품명·속성과 함께 태그를 다시 만들어요. 브랜드·카테고리 이름이 든 태그는 빼요.",
-        "AI태그를 저장하기 전에 검색에 적용되는 태그확인을 한 번 자동으로 해서 적용 안 되는 태그를 빼요. 브랜드와 브랜드처럼 보이는 말(영문 이름·모델명·상품명 맨 앞 [브랜드])도 절대 넣지 않아요. LED·USB 같은 일반 영문은 괜찮아요."
-      ]
     }
   ],
   "news_seen": [
+    "#1680618f2a",
+    "#7320cc7f43",
+    "#0a951035a6",
     "#cddfcfeb7e",
     "#9aa91989da",
     "#fe96bdf668",
     "#282b2d3cd7",
     "#3389c1e907",
+    "#86e4b661be",
     "#aeb7e2b783",
     "#b1b5a77dcb",
     "#eca366e40b",
@@ -178,9 +175,9 @@
     "#6ca7cc7f01",
     "#dcbad7475f",
     "#d53e99397c",
-    "#560ab465c5",
+    "#6665c415b6",
     "#8064c5dcfc",
-    "#862d27a1c0",
+    "#3ec16b5306",
     "#39bd30ba11",
     "#bab188bcc7",
     "#6321957a4f",
@@ -509,6 +506,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.23.5",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.23.5/MODUMODU-update.zip",
+        "sha256": "74712d0555325ec91dce51d848f6245973c8e42659b819509d070fc596c74b52",
+        "published_at": 1797979408,
+        "ready_at": 1798065808,
+        "files_sha256": "ac51ab0c204c18ebf8a35e944b05369262f4bca7d3761f3e27b79b799e05bfe2"
+      },
+      {
         "version": "2026.12.22.9",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.22.9/MODUMODU-update.zip",
         "sha256": "a6e7a42e1e24754bd7c4eb8d3bc10b6746cffd57ac7553dfec8b64805f25ff6d",
@@ -549,59 +554,11 @@
         "published_at": 1797882425,
         "ready_at": 1797968825,
         "files_sha256": "c9a4976e64c6130256d629344ee030b8d50119e1be10c8626274486627b3c8b0"
-      },
-      {
-        "version": "2026.12.21.14",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.21.14/MODUMODU-update.zip",
-        "sha256": "3bd29c73fddb9078725a0842181f3e604452495113c01d48a8fd792614ac3105",
-        "published_at": 1797844489,
-        "ready_at": 1797930889,
-        "files_sha256": "fc24a8160e6a366e2bb0712c61f735747e1153a0390648536fc70340137484fd",
-        "blocked": true,
-        "auto_hold": "테스트용 2026.12.21.14 오류 보고"
-      },
-      {
-        "version": "2026.12.21.9",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.21.9/MODUMODU-update.zip",
-        "sha256": "7f18dfcfe06e5d4ea162360223ac7e78fdc83a32d496ed194bb04f157d3a4faa",
-        "published_at": 1797830788,
-        "ready_at": 1797917188,
-        "files_sha256": "21d6f973b39838423891683c05db1dbb2e7d87f69c6c44945b6e5923c3243543",
-        "blocked": true,
-        "auto_hold": "테스트용 2026.12.21.9 오류 보고"
-      },
-      {
-        "version": "2026.12.20.6",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.20.6/MODUMODU-update.zip",
-        "sha256": "c4133169b4565afa6ca6679b4559cb401f10c99bbb605393698dcf304dae4414",
-        "published_at": 1797782040,
-        "ready_at": 1797868440,
-        "files_sha256": "1060d97d2f11134b61fe852f79f0a65e51ee263f8f007288e5c379bc99aaa140",
-        "blocked": true,
-        "auto_hold": "테스트용 2026.12.20.6 오류 보고"
-      },
-      {
-        "version": "2026.12.20.1",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.20.1/MODUMODU-update.zip",
-        "sha256": "2ec4cc871c5461be267e5d9860a53d26ea826e220924219b9821745bb077d441",
-        "published_at": 1797744415,
-        "ready_at": 1797830815,
-        "files_sha256": "aeefac8363c581e057f9785ebc4d6936a6449f12a8ef23256ae850bab3415d60",
-        "blocked": true,
-        "auto_hold": "테스트용 2026.12.20.1 오류 보고"
-      },
-      {
-        "version": "2026.12.19.1",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.19.1/MODUMODU-update.zip",
-        "sha256": "d616a2c66ad8ed0c8b943ea37697ee2ea234649224f12acd41781f66c6683d0b",
-        "published_at": 1797694073,
-        "ready_at": 1797780473,
-        "files_sha256": "664dfc154ea9bf2a3cbb0e5fabfebd691c31203024b54ed6d83ae323e5cd549c"
       }
     ]
   },
   "files_for": {
-    "version": "2026.12.22.9",
-    "sha256": "043b123bedd18139c9614e525d07fe7b65ad4025fb6d9bf02de457c7bade51b6"
+    "version": "2026.12.23.5",
+    "sha256": "ac51ab0c204c18ebf8a35e944b05369262f4bca7d3761f3e27b79b799e05bfe2"
   }
 }

@@ -1,12 +1,26 @@
 {
-  "version": "2026.12.22.7",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.22.7/MODUMODU-update.zip",
+  "version": "2026.12.22.9",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.22.9/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "8c5fb59045dc1586fd959a4633af19c2d077bd024ab1d1d79a341de89a0ed16d",
+  "sha256": "a6e7a42e1e24754bd7c4eb8d3bc10b6746cffd57ac7553dfec8b64805f25ff6d",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.22.9",
+      "title": "테스트용에서도 상품명·태그·속성 AI를 직접 골라요",
+      "items": [
+        "설정 → AI API의 상품명·태그·속성 칸에서 Claude·ChatGPT·Gemini 중 하나를 고르고 그 회사 API 키를 넣은 뒤 API 저장을 누르세요. 바꾸지 않으면 지금 쓰던 AI 그대로예요. 마스터 키를 같이 쓰는 분은 관리자가 정한 AI를 써요."
+      ]
+    },
+    {
+      "version": "2026.12.22.9",
+      "title": "고른 '이미지 바꾸기' AI 모델이 이제 저장돼요",
+      "items": [
+        "설정 → AI API의 이미지 바꾸기·글씨 지우기 칸에서 모델을 바꾸고 API 저장을 누르면 다시 열어도 그대로이고, 이미지 바꾸기도 그 모델로 해요."
+      ]
+    },
     {
       "version": "2026.12.22.7",
       "title": "송장번호 옆에서 바로 배송조회를 해요",
@@ -147,27 +161,11 @@
         "AI원클릭도 상품명·속성과 함께 태그를 다시 만들어요. 브랜드·카테고리 이름이 든 태그는 빼요.",
         "AI태그를 저장하기 전에 검색에 적용되는 태그확인을 한 번 자동으로 해서 적용 안 되는 태그를 빼요. 브랜드와 브랜드처럼 보이는 말(영문 이름·모델명·상품명 맨 앞 [브랜드])도 절대 넣지 않아요. LED·USB 같은 일반 영문은 괜찮아요."
       ]
-    },
-    {
-      "version": "2026.12.15.4",
-      "title": "AI 단추 옆 숫자 = 아직 안 한 상품, '안 한 것만 바로'",
-      "items": [
-        "AI원클릭·AI상품명·AI속성·AI태그 단추 옆 작은 숫자는 지금 목록(고른 마켓·검색·필터)에서 아직 그 일을 안 한 상품 수예요. AI원클릭은 안 한 상품, AI상품명은 담아 온 상품명 그대로인 상품, AI속성은 카테고리는 있는데 속성이 없는 상품, AI태그는 태그가 없는 상품을 셉니다.",
-        "AI 단추 앞 안 한 것만 바로를 체크하면, AI 단추를 누를 때 상품을 고르지 않아도 그 숫자만큼의 상품을 모두 골라 바로 시작해요. 100개가 넘으면 한 번 물어요. 체크를 끄면 예전처럼 체크한 상품만 합니다.",
-        "상품등록을 누를 때 고른 상품에 빠진 것(카테고리·상품명·속성·태그)이 있으면 한 번 알려 줘요. 그대로 등록 또는 멈추고 채우기를 고르세요. 쿠팡 상품은 태그를 세지 않아요."
-      ]
-    },
-    {
-      "version": "2026.12.15.2",
-      "title": "'채울 것' 칸: 안 채운 상품만 모아 나눠서 채우기",
-      "items": [
-        "상품관리 위쪽 AI원클릭 칸 오른쪽에 채울 것 칸이 생겼어요. 카테고리 없음·상품명 손 안 댐·속성 없음·태그 없음·태그 3개 미만·태그 채우는 중·하나라도 빠짐 중에서 고르면 그 상품만 보이고, 항목마다 상품 수가 나와요.",
-        "고르면 옆에 이 상품 모두 AI태그처럼 그 일을 하는 단추가 나와요. 누르면 보이는 상품을 모두 골라 바로 시작해요. 카테고리 → 상품명 → 속성 → 태그 순서로 하나씩 0으로 만들면 등록 준비가 끝나요.",
-        "상품등록을 누를 때 고른 상품에 빠진 것이 있으면 한 번 알려 줘요. 그대로 등록 또는 멈추고 채우기(빠진 상품만 모아 보기)를 고르세요. 쿠팡 상품은 태그 대신 검색어를 쓰므로 태그는 세지 않아요."
-      ]
     }
   ],
   "news_seen": [
+    "#cddfcfeb7e",
+    "#9aa91989da",
     "#fe96bdf668",
     "#282b2d3cd7",
     "#3389c1e907",
@@ -511,6 +509,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.22.9",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.22.9/MODUMODU-update.zip",
+        "sha256": "a6e7a42e1e24754bd7c4eb8d3bc10b6746cffd57ac7553dfec8b64805f25ff6d",
+        "published_at": 1797935810,
+        "ready_at": 1798022210,
+        "files_sha256": "043b123bedd18139c9614e525d07fe7b65ad4025fb6d9bf02de457c7bade51b6"
+      },
+      {
         "version": "2026.12.22.7",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.22.7/MODUMODU-update.zip",
         "sha256": "8c5fb59045dc1586fd959a4633af19c2d077bd024ab1d1d79a341de89a0ed16d",
@@ -595,7 +601,7 @@
     ]
   },
   "files_for": {
-    "version": "2026.12.22.7",
-    "sha256": "9ad5107d03769e8276e19b751885fe31ed839deb58b4ef90ef8fbe13496b4c2f"
+    "version": "2026.12.22.9",
+    "sha256": "043b123bedd18139c9614e525d07fe7b65ad4025fb6d9bf02de457c7bade51b6"
   }
 }

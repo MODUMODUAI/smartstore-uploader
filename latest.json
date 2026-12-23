@@ -1,12 +1,28 @@
 {
-  "version": "2026.12.23.13",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.23.13/MODUMODU-update.zip",
+  "version": "2026.12.23.15",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.23.15/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "86f80e1d38e892a487defa7b777275dc457492004cac371bbc5e98360e3065b4",
+  "sha256": "68e5f0495dbcc994f78565adbad3d59df4caeadfed706d1d74171bcdb730d20e",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.23.15",
+      "title": "상품표 공급처 칸에 가져온 내 마켓 이름이 나와요",
+      "items": [
+        "내상품가져오기로 가져온 상품은 비어 있던 공급처 칸에 가져온 내 마켓 이름(예: 헤마스)이 보여요. 다른 마켓으로 보낸 상품도 처음 가져온 마켓 이름이 나와요.",
+        "위쪽 공급처 고르기의 헤마스 (내상품 108개)는 헤마스에서 가져와 지금 모두모두에 있는 상품 수예요. 스토어 전체 상품 수가 아니에요."
+      ]
+    },
+    {
+      "version": "2026.12.23.15",
+      "title": "도움말이 전체 화면으로 넓어지고 내용이 새로워졌어요",
+      "items": [
+        "도움말 글이 오른쪽 끝까지 넓게 나오고 글씨가 커졌어요. 통계·광고 도움말이 새로 생겼어요.",
+        "설정 → 광고계정API의 키가 광고뿐 아니라 상품명과 카테고리 검색어에도 쓰인다는 설명을 넣었어요."
+      ]
+    },
     {
       "version": "2026.12.23.13",
       "title": "네이버광고 '상품별 성과'가 '구매완료 상품 성과'로 바뀌었어요",
@@ -143,28 +159,15 @@
       "items": [
         "상품관리 위쪽 상품검색으로 찾으면, 결과 줄의 상품명·카테고리·판매자코드·모델명·브랜드·제조사 칸에서 찾은 낱말이 노란색으로 칠해져요. 검색 칸을 비우면 색도 사라져요."
       ]
-    },
-    {
-      "version": "2026.12.17.41",
-      "title": "이미지바꾸기에서 '대표로'를 누르면 그 그림이 1번(목록이미지)이 돼요",
-      "items": [
-        "상품 1개 이미지바꾸기 창에서 2번 뒤 그림의 대표로를 누르면 그 그림이 1번 자리로 옮겨지고 대표가 돼요. 나머지 순서는 그대로예요. 저장을 눌러야 저장돼요.",
-        "아래 번호 목록에서 줄을 끌어 놓아도 순서가 바뀌어요."
-      ]
-    },
-    {
-      "version": "2026.12.17.36",
-      "title": "상품검색 칸을 비우면 검색이 바로 풀려요",
-      "items": [
-        "상품관리 위쪽 상품검색 칸의 글자를 지우거나 칸 끝 ✕ 를 누르면 바로 전체 목록으로 돌아와요. 새로고침해도 지운 검색어가 다시 나오지 않아요."
-      ]
     }
   ],
   "news_seen": [
+    "#5bedfbf02e",
     "#c6245f4ba9",
     "#1680618f2a",
     "#7320cc7f43",
     "#81c35fe2b6",
+    "#a43b53b4aa",
     "#0a951035a6",
     "#cddfcfeb7e",
     "#9aa91989da",
@@ -512,6 +515,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.23.15",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.23.15/MODUMODU-update.zip",
+        "sha256": "68e5f0495dbcc994f78565adbad3d59df4caeadfed706d1d74171bcdb730d20e",
+        "published_at": 1798015083,
+        "ready_at": 1798101483,
+        "files_sha256": "8e160f7161bdf07021644e241c1a930a0984fb7635d474cb756c03ad6b77448a"
+      },
+      {
         "version": "2026.12.23.13",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.23.13/MODUMODU-update.zip",
         "sha256": "86f80e1d38e892a487defa7b777275dc457492004cac371bbc5e98360e3065b4",
@@ -550,29 +561,11 @@
         "published_at": 1797925861,
         "ready_at": 1798012261,
         "files_sha256": "9ad5107d03769e8276e19b751885fe31ed839deb58b4ef90ef8fbe13496b4c2f"
-      },
-      {
-        "version": "2026.12.22.4",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.22.4/MODUMODU-update.zip",
-        "sha256": "871ed65a1bc37ac15759a507af0efe6235f09ac44a10eb4ddcf108ed8e773a27",
-        "published_at": 1797916793,
-        "ready_at": 1798003193,
-        "files_sha256": "1b15a57167db3eabefa5a633a43b77432a20810d973dfc48c6be6b150b1a920e",
-        "blocked": true,
-        "auto_hold": "테스트용 2026.12.22.4 오류 보고"
-      },
-      {
-        "version": "2026.12.22.2",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.22.2/MODUMODU-update.zip",
-        "sha256": "dfae50f96729ef07c8aee3bb5eb9c8f63c49191905ee5a5932baeb6146ad5083",
-        "published_at": 1797905817,
-        "ready_at": 1797992217,
-        "files_sha256": "24428f696977da95e95f331fefaa9f475e4ceb7adda60ce868aef71a838390a0"
       }
     ]
   },
   "files_for": {
-    "version": "2026.12.23.13",
-    "sha256": "f1c8f1525e89721affa7c2a965721780af01a8c7fa4dad0cc267c725c2d973d2"
+    "version": "2026.12.23.15",
+    "sha256": "8e160f7161bdf07021644e241c1a930a0984fb7635d474cb756c03ad6b77448a"
   }
 }

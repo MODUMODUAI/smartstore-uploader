@@ -1,12 +1,30 @@
 {
-  "version": "2026.12.23.5",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.23.5/MODUMODU-update.zip",
+  "version": "2026.12.23.12",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.23.12/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "74712d0555325ec91dce51d848f6245973c8e42659b819509d070fc596c74b52",
+  "sha256": "6817bc011e8ba79b7162529b884a25ab1a6bd0c1b2088ffe762014238f1a0c87",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.23.12",
+      "title": "'상품업데이트' 단추 하나에서 두 가지를 골라요",
+      "items": [
+        "마켓 상품 화면의 '판매정보업데이트'가 상품업데이트로 바뀌었어요. 누르면 원본상품업데이트(공급처에서 원본을 다시 받기)와 판매상품업데이트(예전 판매정보업데이트와 같은 일) 중에서 골라요.",
+        "마스터상품 화면의 '정보업데이트'는 이름만 원본상품업데이트로 바뀌었어요. 하는 일은 같아요.",
+        "상품관리 위쪽의 배송비 고르기 칸, 상태 '전체' 단추, '고친 기록' 단추, 상품 수 안내글은 없앴어요. 대기·등록·오류·판매중지·전시중지는 눌린 단추를 한 번 더 누르면 전체가 보여요."
+      ]
+    },
+    {
+      "version": "2026.12.23.12",
+      "title": "상품표에 '배송비' 필터가 생겼어요 (2026-12-23 없앴어요)",
+      "items": [
+        "상품관리 위쪽 공급처 옆 배송비 칸에서 0원·빈칸을 고르면 배송비가 비었거나 0원인 상품만 보입니다. 마켓에 보내기 전에 배송비가 빠진 상품을 한눈에 찾을 수 있어요.",
+        "빈칸만은 공급처에서 배송비를 못 가져온 상품, 0원만은 무료배송 상품입니다. 항목 옆 숫자가 지금 목록의 상품 수이고, 0원·빈칸 상품이 있으면 '배송비' 글자가 주황색이 됩니다.",
+        "찾은 상품은 표의 배송비 칸에 바로 숫자를 넣어 고치면 됩니다."
+      ]
+    },
     {
       "version": "2026.12.23.5",
       "title": "배송/가격을 누르면 바로 배송템플릿이 열려요",
@@ -139,24 +157,10 @@
       "items": [
         "이미지바꾸기 창 그림 칸 밑 대표이미지 번호 1~5를 누르면 그 이미지가 1번(대표)으로 옮겨져요. 상세 잘라 채우기로 넣은 이미지 중 좋은 것을 골라 대표로 쓰세요. 저장을 눌러야 반영돼요. 상세에서 잘라 만든 그림은 스마트스토어에만 대표로 올라가고, 쿠팡·11번가 등은 공급처 주소가 있는 그림만 받아서 주소 있는 다음 그림이 대표가 돼요."
       ]
-    },
-    {
-      "version": "2026.12.17.19",
-      "title": "상품표 모델명순 정렬",
-      "items": [
-        "상품관리 표의 모델명 머리글을 누르면 모델명순으로 정렬돼요. 처음 누르면 가나다·숫자순이고 모델명이 빈 상품은 맨 뒤에 모여요. 한 번 더 누르면 반대로 정렬돼요."
-      ]
-    },
-    {
-      "version": "2026.12.17.19",
-      "title": "여러 상품 카테고리바꾸기 창이 다시 떠요",
-      "items": [
-        "상품을 2개 이상 체크하고 카테고리바꾸기를 누르면 예전처럼 카테고리바꾸기 창이 떠요. 상품마다 상품명 전체로 네이버쇼핑을 검색해 찾은 카테고리를 표로 보여 주고, 확인한 뒤 상품마다 찾은 카테고리로 저장을 누르면 한 번에 저장돼요.",
-        "표에서 상품마다 다른 카테고리를 고를 수 있고, 아래에서 검색해 모두 같은 카테고리로 넣을 수도 있어요."
-      ]
     }
   ],
   "news_seen": [
+    "#c6245f4ba9",
     "#1680618f2a",
     "#7320cc7f43",
     "#0a951035a6",
@@ -421,7 +425,7 @@
     "#fc06aa1b09",
     "#35662c5f61",
     "#c0b211bc6f",
-    "#d644d5a265",
+    "#ecccad3bd9",
     "#5fcc7207d8",
     "#73bd93de8f",
     "#1b249b21ca",
@@ -506,6 +510,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.23.12",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.23.12/MODUMODU-update.zip",
+        "sha256": "6817bc011e8ba79b7162529b884a25ab1a6bd0c1b2088ffe762014238f1a0c87",
+        "published_at": 1797996640,
+        "ready_at": 1798083040,
+        "files_sha256": "58371dafe46cf468d98c44ebefc433635d758c2c886972b1ce186b3e720d1be8"
+      },
+      {
         "version": "2026.12.23.5",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.23.5/MODUMODU-update.zip",
         "sha256": "74712d0555325ec91dce51d848f6245973c8e42659b819509d070fc596c74b52",
@@ -546,19 +558,11 @@
         "published_at": 1797905817,
         "ready_at": 1797992217,
         "files_sha256": "24428f696977da95e95f331fefaa9f475e4ceb7adda60ce868aef71a838390a0"
-      },
-      {
-        "version": "2026.12.21.17",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.21.17/MODUMODU-update.zip",
-        "sha256": "511def17b8c8d8405993126c54d48ca3b3b0a5d5b144729f3348d217c4a46831",
-        "published_at": 1797882425,
-        "ready_at": 1797968825,
-        "files_sha256": "c9a4976e64c6130256d629344ee030b8d50119e1be10c8626274486627b3c8b0"
       }
     ]
   },
   "files_for": {
-    "version": "2026.12.23.5",
-    "sha256": "ac51ab0c204c18ebf8a35e944b05369262f4bca7d3761f3e27b79b799e05bfe2"
+    "version": "2026.12.23.12",
+    "sha256": "58371dafe46cf468d98c44ebefc433635d758c2c886972b1ce186b3e720d1be8"
   }
 }

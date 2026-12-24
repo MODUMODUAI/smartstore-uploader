@@ -1,12 +1,37 @@
 {
-  "version": "2026.12.24.2",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.24.2/MODUMODU-update.zip",
+  "version": "2026.12.24.13",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.24.13/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "95f801550f0bfd9eca882097cda76d1537d2f1069414ee012a88d6d014e0c7c8",
+  "sha256": "31239ad87c02c36ebcea7bcd86d159d446eb9902603d73325991cde812072c3b",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.24.13",
+      "title": "등록한 상품의 대표이미지도 스토어에 보낼 수 있어요",
+      "items": [
+        "등록 상품에서 상품업데이트 → 판매상품업데이트를 누르고 대표이미지를 체크한 뒤 적용하세요. 상품관리의 대표이미지(1번 사진)가 스마트스토어 상품의 대표이미지로 바뀌어요.",
+        "나머지 사진과 체크하지 않은 항목은 스토어에 있는 그대로예요. 대표이미지 사진을 구하지 못하면 바꾸지 않고 이유를 알려 줘요."
+      ]
+    },
+    {
+      "version": "2026.12.24.13",
+      "title": "상품 줄을 눌러도 체크가 바뀌지 않아요",
+      "items": [
+        "상품관리 표에서 상품명·카테고리 같은 칸을 누르면 아래 미리보기만 그 상품으로 바뀌어요. 체크해 둔 상품은 그대로 있고, 누른 상품이 저절로 체크되지도 않아요.",
+        "체크는 줄 맨 왼쪽 체크칸을 누르거나, 여러 줄에 걸쳐 끌면 돼요. AI 가공·상품등록은 체크한 상품에만 해요."
+      ]
+    },
+    {
+      "version": "2026.12.24.13",
+      "title": "회원 비밀번호는 10자 이상으로 정해요",
+      "items": [
+        "새로 가입하거나 비밀번호를 바꿀 때만 적용돼요. 지금 쓰는 비밀번호로는 그대로 들어갈 수 있어요.",
+        "특수문자는 넣어도 되고 안 넣어도 돼요. 아이디·이메일·전화번호가 들어간 비밀번호와 1234·password 같은 흔한 비밀번호는 쓸 수 없어요.",
+        "다른 사이트에서 쓰는 비밀번호는 쓰지 마세요. 그 사이트에서 새어 나가면 여기도 위험해져요."
+      ]
+    },
     {
       "version": "2026.12.24.2",
       "title": "여러 상품 대표이미지 글씨를 한꺼번에 지워요",
@@ -139,30 +164,12 @@
       "items": [
         "설정 → AI API의 이미지 바꾸기·글씨 지우기 칸에서 모델을 바꾸고 API 저장을 누르면 다시 열어도 그대로이고, 이미지 바꾸기도 그 모델로 해요."
       ]
-    },
-    {
-      "version": "2026.12.22.7",
-      "title": "송장번호 옆에서 바로 배송조회를 해요",
-      "items": [
-        "주문관리 발송대기·배송중 표의 송장번호 오른쪽 배송조회를 누르면 그 택배사의 배송조회 화면이 새 창으로 열려요."
-      ]
-    },
-    {
-      "version": "2026.12.19.1",
-      "title": "AI상품명 창에 'AI에게 요청' 칸이 생겼어요",
-      "items": [
-        "AI상품명 창 아래 AI에게 요청 칸에 바라는 점(예: '접이식' 단어는 꼭 넣어 줘)을 적고 시작을 누르세요. 비워 두면 예전과 똑같아요. 브랜드·등록금지어·상세페이지에 없는 말은 요청해도 넣지 않아요."
-      ]
-    },
-    {
-      "version": "2026.12.18.23",
-      "title": "상품표 '옵션' 칸에서 옵션과 추가옵션을 따로 보여 줘요",
-      "items": [
-        "모델명 오른쪽 옵션 칸에 ○/✕ 가 두 개예요. 왼쪽은 옵션, 오른쪽은 추가옵션(추가상품)이에요."
-      ]
     }
   ],
   "news_seen": [
+    "#a1ca9619a2",
+    "#ef061f5dc1",
+    "#1e2c0eeec3",
     "#f280968df7",
     "#06e76c3234",
     "#ddb63b62fa",
@@ -519,6 +526,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.24.13",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.24.13/MODUMODU-update.zip",
+        "sha256": "31239ad87c02c36ebcea7bcd86d159d446eb9902603d73325991cde812072c3b",
+        "published_at": 1798085600,
+        "ready_at": 1798172000,
+        "files_sha256": "37671a3f69e11aa18c345e055df5adb4569a1304247fbf4e3d3a72b918403717"
+      },
+      {
         "version": "2026.12.24.2",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.24.2/MODUMODU-update.zip",
         "sha256": "95f801550f0bfd9eca882097cda76d1537d2f1069414ee012a88d6d014e0c7c8",
@@ -557,27 +572,11 @@
         "published_at": 1797996640,
         "ready_at": 1798083040,
         "files_sha256": "58371dafe46cf468d98c44ebefc433635d758c2c886972b1ce186b3e720d1be8"
-      },
-      {
-        "version": "2026.12.23.5",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.23.5/MODUMODU-update.zip",
-        "sha256": "74712d0555325ec91dce51d848f6245973c8e42659b819509d070fc596c74b52",
-        "published_at": 1797979408,
-        "ready_at": 1798065808,
-        "files_sha256": "ac51ab0c204c18ebf8a35e944b05369262f4bca7d3761f3e27b79b799e05bfe2"
-      },
-      {
-        "version": "2026.12.22.9",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.22.9/MODUMODU-update.zip",
-        "sha256": "a6e7a42e1e24754bd7c4eb8d3bc10b6746cffd57ac7553dfec8b64805f25ff6d",
-        "published_at": 1797935810,
-        "ready_at": 1798022210,
-        "files_sha256": "043b123bedd18139c9614e525d07fe7b65ad4025fb6d9bf02de457c7bade51b6"
       }
     ]
   },
   "files_for": {
-    "version": "2026.12.24.2",
-    "sha256": "4cabcc24eea14e19c5bbc30cb2e85e50823c107d65d2f22858ce7a4468a9a8c5"
+    "version": "2026.12.24.13",
+    "sha256": "37671a3f69e11aa18c345e055df5adb4569a1304247fbf4e3d3a72b918403717"
   }
 }

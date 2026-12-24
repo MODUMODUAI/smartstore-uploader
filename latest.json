@@ -541,7 +541,9 @@
         "sha256": "3f8cdbeb855af8d932fcda6174e8219c161b24ae707a19cdf0bdda490d30aefc",
         "published_at": 1798125802,
         "ready_at": 1798212202,
-        "files_sha256": "4e8f9a1ebdecb3fe8591e19bb621bbccd8b1ea1c64a8d8ca4d37126fdfb24bcf"
+        "files_sha256": "4e8f9a1ebdecb3fe8591e19bb621bbccd8b1ea1c64a8d8ca4d37126fdfb24bcf",
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.24.18 오류 보고"
       },
       {
         "version": "2026.12.24.14",

@@ -1,12 +1,28 @@
 {
-  "version": "2026.12.24.13",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.24.13/MODUMODU-update.zip",
+  "version": "2026.12.24.14",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.24.14/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "31239ad87c02c36ebcea7bcd86d159d446eb9902603d73325991cde812072c3b",
+  "sha256": "4e6248ae5afc097ec002e132f548aeea4f623a368085335a213cd9c507400bed",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.24.14",
+      "title": "공급처가 접속을 막으면 그 공급처만 잠시 쉬어요",
+      "items": [
+        "상품담기·정보업데이트·품절관리 중에 공급처가 접속을 막으면 그 공급처만 5~30분 쉬고, 이유와 몇 분 뒤에 다시 하면 되는지 알려 줘요. 다른 공급처와 평소 속도는 그대로예요.",
+        "바로 다시 해 보려면 공급처 화면에서 그 공급처를 고르고 공급처로그인을 누르세요."
+      ]
+    },
+    {
+      "version": "2026.12.24.14",
+      "title": "'오류 보내기'에 화면 캡처가 함께 가요",
+      "items": [
+        "위쪽 오류 보내기를 누르면 그때 보이던 모두모두 화면을 찍어 창에 미리 보여 줘요. 고객 이름·전화·주소가 보이면 화면 캡처 같이 보내기 체크를 빼고 보내세요. 그러면 예전처럼 오류 기록만 가요. 주문관리·고객문의·회원관리·설정·공급처처럼 고객 정보나 키가 보일 수 있는 화면에서는 처음부터 체크가 빠져 있어요.",
+        "마스터는 오류관리에서 화면 캡처 보기를 눌러 봐요. 그림은 14일까지만 볼 수 있고 그 뒤 정리돼요. 저절로 보내는 오류에는 그림이 안 붙어요."
+      ]
+    },
     {
       "version": "2026.12.24.13",
       "title": "등록한 상품의 대표이미지도 스토어에 보낼 수 있어요",
@@ -150,20 +166,6 @@
       "items": [
         "왼쪽에서 스마트스토어 마켓을 고른 채 가격세트를 만들면 마켓 계정에 스마트스토어 계정만 보여요."
       ]
-    },
-    {
-      "version": "2026.12.22.9",
-      "title": "테스트용에서도 상품명·태그·속성 AI를 직접 골라요",
-      "items": [
-        "설정 → AI API의 상품명·태그·속성 칸에서 Claude·ChatGPT·Gemini 중 하나를 고르고 그 회사 API 키를 넣은 뒤 API 저장을 누르세요. 바꾸지 않으면 지금 쓰던 AI 그대로예요. 마스터 키를 같이 쓰는 분은 관리자가 정한 AI를 써요."
-      ]
-    },
-    {
-      "version": "2026.12.22.9",
-      "title": "고른 '이미지 바꾸기' AI 모델이 이제 저장돼요",
-      "items": [
-        "설정 → AI API의 이미지 바꾸기·글씨 지우기 칸에서 모델을 바꾸고 API 저장을 누르면 다시 열어도 그대로이고, 이미지 바꾸기도 그 모델로 해요."
-      ]
     }
   ],
   "news_seen": [
@@ -172,6 +174,7 @@
     "#1e2c0eeec3",
     "#f280968df7",
     "#06e76c3234",
+    "#8feda44c59",
     "#ddb63b62fa",
     "#5bedfbf02e",
     "#c6245f4ba9",
@@ -237,6 +240,7 @@
     "#43c463020a",
     "#5167e0970a",
     "#4005df84f3",
+    "#0a93804127",
     "#086ff21fde",
     "#11afa9299e",
     "#880f0bbbdb",
@@ -526,6 +530,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.24.14",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.24.14/MODUMODU-update.zip",
+        "sha256": "4e6248ae5afc097ec002e132f548aeea4f623a368085335a213cd9c507400bed",
+        "published_at": 1798093834,
+        "ready_at": 1798180234,
+        "files_sha256": "a52cb55e9115c3d6ca430451b59e3259e6e14a99a71deccc2a9b951e12faa9e6"
+      },
+      {
         "version": "2026.12.24.13",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.24.13/MODUMODU-update.zip",
         "sha256": "31239ad87c02c36ebcea7bcd86d159d446eb9902603d73325991cde812072c3b",
@@ -564,19 +576,11 @@
         "published_at": 1798003576,
         "ready_at": 1798089976,
         "files_sha256": "f1c8f1525e89721affa7c2a965721780af01a8c7fa4dad0cc267c725c2d973d2"
-      },
-      {
-        "version": "2026.12.23.12",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.23.12/MODUMODU-update.zip",
-        "sha256": "6817bc011e8ba79b7162529b884a25ab1a6bd0c1b2088ffe762014238f1a0c87",
-        "published_at": 1797996640,
-        "ready_at": 1798083040,
-        "files_sha256": "58371dafe46cf468d98c44ebefc433635d758c2c886972b1ce186b3e720d1be8"
       }
     ]
   },
   "files_for": {
-    "version": "2026.12.24.13",
-    "sha256": "37671a3f69e11aa18c345e055df5adb4569a1304247fbf4e3d3a72b918403717"
+    "version": "2026.12.24.14",
+    "sha256": "a52cb55e9115c3d6ca430451b59e3259e6e14a99a71deccc2a9b951e12faa9e6"
   }
 }

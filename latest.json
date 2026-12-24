@@ -1,12 +1,36 @@
 {
-  "version": "2026.12.24.14",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.24.14/MODUMODU-update.zip",
+  "version": "2026.12.24.18",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.24.18/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "4e6248ae5afc097ec002e132f548aeea4f623a368085335a213cd9c507400bed",
+  "sha256": "3f8cdbeb855af8d932fcda6174e8219c161b24ae707a19cdf0bdda490d30aefc",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.24.18",
+      "title": "상품명에서 비슷한 글자를 AI로 한꺼번에 지워요",
+      "items": [
+        "상품관리 → 찾아 바꾸기 → AI로 비슷한 것까지 지우기에 (#121096)처럼 예시를 적으면 비슷한 글자를 종류별로 보여 줘요. 체크한 것만 지우고, 4000mAh 같은 규격은 남겨요. 잘못 지우면 ↶ 로 되돌려요."
+      ]
+    },
+    {
+      "version": "2026.12.24.18",
+      "title": "주문관리에서 원가를 직접 넣어 마진율을 볼 수 있어요",
+      "items": [
+        "주문관리 표의 단가 옆 원가 칸이 비어 있으면 상품 1개 원가를 넣고 Enter를 누르세요. 마진율·마진액과 아래 합계가 바로 나와요.",
+        "같은 상품·같은 옵션 주문에는 다음에도 그 원가가 나와요. 옆 공급처배송비 칸에 값이 나오면 마진에서 자동으로 빠지니 원가만 넣으세요. 그 칸이 비어 있으면 배송비는 빠지지 않은 마진이에요.",
+        "상품관리에 원가가 있는 상품은 그 원가를 그대로 보여 주고, 고치기는 상품관리에서 해요. 손으로 넣은 원가는 통계·정산내역·네이버광고의 마진에도 함께 쓰여요."
+      ]
+    },
+    {
+      "version": "2026.12.24.18",
+      "title": "클립·릴스·쇼츠·틱톡·스레드 화면에서 바로 상품을 골라요",
+      "items": [
+        "왼쪽 마케팅 글쓰기에서 네이버 클립·인스타 릴스·유튜브 쇼츠·틱톡·스레드를 열면 스토어별 등록 상품 목록이 나와요. 상품을 체크하고(한 번에 10개까지) AI 글 만들기를 누르세요. 상품명·모델명·판매자코드로 찾을 수도 있어요.",
+        "상품관리에서 체크하고 오면 그 상품이 처음부터 골라져 있어요."
+      ]
+    },
     {
       "version": "2026.12.24.14",
       "title": "공급처가 접속을 막으면 그 공급처만 잠시 쉬어요",
@@ -145,30 +169,12 @@
         "매일 아침 7시 30분이 지나면, 프로그램이 한가할 때 공급처마다 담아 둔 상품 하나를 읽어 봐요. 로그인·가격·상세페이지가 안 읽히면 화면 위쪽에 막힌 공급처와 이유가 나와요. 상품은 바꾸지 않아요.",
         "공급처 메뉴 위쪽 매일 점검을 누르면 공급처마다 결과를 보고, 지금 확인을 누르거나 시각을 바꾸거나 끌 수 있어요."
       ]
-    },
-    {
-      "version": "2026.12.23.5",
-      "title": "작업상태 칸에 마켓별 진행률이 나와요",
-      "items": [
-        "마켓으로 보내기·상품등록·상품정보 업데이트를 하면 작업상태 칸 오른쪽에 마켓마다 한 줄씩 나와요. 끝난 만큼 줄이 차오르고, 멈추거나 실패하면 바로 밑에 이유가 나와요. 다 봤으면 ×를 눌러 치우세요."
-      ]
-    },
-    {
-      "version": "2026.12.23.5",
-      "title": "배송템플릿 화면 묶음 정리",
-      "items": [
-        "배송템플릿 화면을 묶음별로 나눠 보기 쉽게 했어요."
-      ]
-    },
-    {
-      "version": "2026.12.23.5",
-      "title": "가격세트 마켓 계정에 스마트스토어만 보여요",
-      "items": [
-        "왼쪽에서 스마트스토어 마켓을 고른 채 가격세트를 만들면 마켓 계정에 스마트스토어 계정만 보여요."
-      ]
     }
   ],
   "news_seen": [
+    "#4010c007fc",
+    "#a371c1883b",
+    "#59ee11c984",
     "#a1ca9619a2",
     "#ef061f5dc1",
     "#1e2c0eeec3",
@@ -530,6 +536,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.24.18",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.24.18/MODUMODU-update.zip",
+        "sha256": "3f8cdbeb855af8d932fcda6174e8219c161b24ae707a19cdf0bdda490d30aefc",
+        "published_at": 1798125802,
+        "ready_at": 1798212202,
+        "files_sha256": "4e8f9a1ebdecb3fe8591e19bb621bbccd8b1ea1c64a8d8ca4d37126fdfb24bcf"
+      },
+      {
         "version": "2026.12.24.14",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.24.14/MODUMODU-update.zip",
         "sha256": "4e6248ae5afc097ec002e132f548aeea4f623a368085335a213cd9c507400bed",
@@ -560,27 +574,11 @@
         "published_at": 1798023727,
         "ready_at": 1798110127,
         "files_sha256": "4b477a27031c7a463e4dfbb7df44988eb093ab8c1d1841150c870b36e884c409"
-      },
-      {
-        "version": "2026.12.23.15",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.23.15/MODUMODU-update.zip",
-        "sha256": "68e5f0495dbcc994f78565adbad3d59df4caeadfed706d1d74171bcdb730d20e",
-        "published_at": 1798015083,
-        "ready_at": 1798101483,
-        "files_sha256": "8e160f7161bdf07021644e241c1a930a0984fb7635d474cb756c03ad6b77448a"
-      },
-      {
-        "version": "2026.12.23.13",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.23.13/MODUMODU-update.zip",
-        "sha256": "86f80e1d38e892a487defa7b777275dc457492004cac371bbc5e98360e3065b4",
-        "published_at": 1798003576,
-        "ready_at": 1798089976,
-        "files_sha256": "f1c8f1525e89721affa7c2a965721780af01a8c7fa4dad0cc267c725c2d973d2"
       }
     ]
   },
   "files_for": {
-    "version": "2026.12.24.14",
-    "sha256": "a52cb55e9115c3d6ca430451b59e3259e6e14a99a71deccc2a9b951e12faa9e6"
+    "version": "2026.12.24.18",
+    "sha256": "4e8f9a1ebdecb3fe8591e19bb621bbccd8b1ea1c64a8d8ca4d37126fdfb24bcf"
   }
 }

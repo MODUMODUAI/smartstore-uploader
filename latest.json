@@ -1,12 +1,42 @@
 {
-  "version": "2026.12.27.1",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.27.1/MODUMODU-update.zip",
+  "version": "2026.12.27.10",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.27.10/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "0e244330f1f6d9f67e1d84ebfaf040a9205ca6097e78ac956cbf5a30d37c92ed",
+  "sha256": "49db8bcd87ea41498190af82b0d78ead1bde83c929c743f1418c7adc5ee9dcf2",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.27.10",
+      "title": "상품명 속 등록금지키워드가 빨간색으로 보여요",
+      "items": [
+        "상품표 상품명에 든 등록금지키워드가 상품등록 전에 빨간색으로 보여요. 스마트스토어 등록 창에도 해당 상품명이 나와요. 등록을 막지는 않고, 예전처럼 등록할 때 한 번 물어요."
+      ]
+    },
+    {
+      "version": "2026.12.27.10",
+      "title": "통계를 스토어별로 볼 수 있어요",
+      "items": [
+        "통계 화면 기간 단추 아래 스토어 줄에서 스토어를 누르면 카드·그래프·표·엑셀이 모두 그 스토어만 나와요. 전체를 누르면 카드 아래 스토어별 표에서 주문·결제·정산·마진·광고비를 나란히 비교해요."
+      ]
+    },
+    {
+      "version": "2026.12.27.10",
+      "title": "자동 품절관리 설정이 맨 위로",
+      "items": [
+        "품절관리 설정이 화면 맨 위에 낮게 놓여요. 마지막 결과는 그 바로 아래예요. 결과를 메일로 받기는 없어졌고 메일은 보내지 않아요.",
+        "설정 아래 도매처별 작업 내역에서 정한 시각에 어떤 도매처를 확인·업데이트했는지 보여요. 도중에 프로그램이 꺼지면 '마치지 못함'으로 남아요.",
+        "바로 돌리는 단추 이름이 지금 모든 품절 업데이트로 바뀌었어요."
+      ]
+    },
+    {
+      "version": "2026.12.27.10",
+      "title": "카테고리·상품명·속성·태그를 고칠 때 빨리 끝나요",
+      "items": [
+        "카테고리·속성·태그 저장, 상품명 찾아 바꾸기, 태그검사 뒤에 전체 상품 목록을 다시 받지 않고 바꾼 상품만 고쳐 바로 끝나요."
+      ]
+    },
     {
       "version": "2026.12.27.1",
       "title": "AI작업이 안 된 상품이 맨 위로 올라와요",
@@ -129,45 +159,15 @@
       "items": [
         "업데이트가 몇 초 만에 끝나면 안내창이 안 보이던 것을 고쳤어요. 이제 새 버전으로 다시 켜질 때까지 안내창이 남아 있어요."
       ]
-    },
-    {
-      "version": "2026.12.23.16",
-      "title": "공지사항은 상세페이지에 넣지 않고 '설정함'만 해요",
-      "items": [
-        "공지가 상세페이지와 스토어 공지사항에 두 번 보이던 것을 없앴어요. 공지사항관리에서 공지 하나를 고르고 공지사항 설정함을 누르면, 상품등록 때 네이버 상품의 공지사항만 설정함이 돼요.",
-        "이미 등록한 상품은 저절로 바뀌지 않아요. 상품을 골라 상품등록을 누르고 '상품정보 업데이트할까요?'에서 확인을 누르면, 지금 상세페이지 내용으로 다시 보내면서 위에 붙던 공지가 빠져요.",
-        "'공지사항만들기'와 '새로 가져오는 상품 기본값'은 없앴어요. 새 공지는 판매자센터에서 만든 뒤 스마트스토어에서 가져오기를 누르세요."
-      ]
-    },
-    {
-      "version": "2026.12.23.15",
-      "title": "상품표 공급처 칸에 가져온 내 마켓 이름이 나와요",
-      "items": [
-        "내상품가져오기로 가져온 상품은 비어 있던 공급처 칸에 가져온 내 마켓 이름(예: 헤마스)이 보여요. 다른 마켓으로 보낸 상품도 처음 가져온 마켓 이름이 나와요.",
-        "위쪽 공급처 고르기의 헤마스 (내상품 108개)는 헤마스에서 가져와 지금 모두모두에 있는 상품 수예요. 스토어 전체 상품 수가 아니에요."
-      ]
-    },
-    {
-      "version": "2026.12.23.15",
-      "title": "도움말이 전체 화면으로 넓어지고 내용이 새로워졌어요",
-      "items": [
-        "도움말 글이 오른쪽 끝까지 넓게 나오고 글씨가 커졌어요. 통계·광고 도움말이 새로 생겼어요.",
-        "설정 → 광고계정API의 키가 광고뿐 아니라 상품명과 카테고리 검색어에도 쓰인다는 설명을 넣었어요."
-      ]
-    },
-    {
-      "version": "2026.12.23.13",
-      "title": "네이버광고 '상품별 성과'가 '구매완료 상품 성과'로 바뀌었어요",
-      "items": [
-        "쇼핑검색 광고로 실제로 팔린 상품만 나와요. 상품마다 어떤 키워드로 샀는지, 구매 건수·매출, 광고비, ROAS가 한 줄에 보여요.",
-        "구매 키워드는 네이버 보고서를 하루치씩 받아 저절로 채워져요. 네이버가 최근 45일, 어제까지만 주고, 네이버가 알려 주지 않은 구매는 '키워드 확인 안 됨'으로 나와요.",
-        "예전 표(상품 광고 켜고 끄기·광고비 뺀 마진)는 아래쪽 광고 중인 모든 상품 보기를 누르면 그대로 있어요."
-      ]
     }
   ],
   "news_seen": [
+    "#8ad2c66f00",
+    "#66e4cb5570",
+    "#f9c2b7ef08",
     "#72ea5a7ec1",
     "#3b0cb9fb13",
+    "#5edd94ecd5",
     "#3d0172334e",
     "#1a4abf4df7",
     "#ad8c355d1c",
@@ -536,43 +536,25 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.27.10",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.27.10/MODUMODU-update.zip",
+        "sha256": "49db8bcd87ea41498190af82b0d78ead1bde83c929c743f1418c7adc5ee9dcf2",
+        "published_at": 1798391806,
+        "ready_at": 1798478206,
+        "files_sha256": "1a47df0071fb2ae6bedfe3a67c41520b90dc93c3afabe40f4a0e9e711e6d4c43"
+      },
+      {
         "version": "2026.12.27.1",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.27.1/MODUMODU-update.zip",
         "sha256": "0e244330f1f6d9f67e1d84ebfaf040a9205ca6097e78ac956cbf5a30d37c92ed",
         "published_at": 1798303157,
         "ready_at": 1798389557,
         "files_sha256": "d06f34c41b9adb8fc2d428ec856e7d9b5d4e19963a7a31f34d54022bc8318362"
-      },
-      {
-        "version": "2026.12.26.1",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.26.1/MODUMODU-update.zip",
-        "sha256": "237e80ad20e527357a71347ef6074bdd8e95c6e1f49a67575cb3b6f7e5aaf3d2",
-        "published_at": 1798219003,
-        "ready_at": 1798305403,
-        "files_sha256": "1b61c863b4c0868ccad15535f1de713bd227f6c8859bce4083c250c0e5260c2d"
-      },
-      {
-        "version": "2026.12.24.18",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.24.18/MODUMODU-update.zip",
-        "sha256": "3f8cdbeb855af8d932fcda6174e8219c161b24ae707a19cdf0bdda490d30aefc",
-        "published_at": 1798125802,
-        "ready_at": 1798212202,
-        "files_sha256": "4e8f9a1ebdecb3fe8591e19bb621bbccd8b1ea1c64a8d8ca4d37126fdfb24bcf",
-        "blocked": true,
-        "auto_hold": "테스트용 2026.12.24.18 오류 보고"
-      },
-      {
-        "version": "2026.12.24.14",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.24.14/MODUMODU-update.zip",
-        "sha256": "4e6248ae5afc097ec002e132f548aeea4f623a368085335a213cd9c507400bed",
-        "published_at": 1798093834,
-        "ready_at": 1798180234,
-        "files_sha256": "a52cb55e9115c3d6ca430451b59e3259e6e14a99a71deccc2a9b951e12faa9e6"
       }
     ]
   },
   "files_for": {
-    "version": "2026.12.27.1",
-    "sha256": "d06f34c41b9adb8fc2d428ec856e7d9b5d4e19963a7a31f34d54022bc8318362"
+    "version": "2026.12.27.10",
+    "sha256": "1a47df0071fb2ae6bedfe3a67c41520b90dc93c3afabe40f4a0e9e711e6d4c43"
   }
 }

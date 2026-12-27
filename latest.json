@@ -1,12 +1,28 @@
 {
-  "version": "2026.12.27.10",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.27.10/MODUMODU-update.zip",
+  "version": "2026.12.28.3",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.28.3/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "49db8bcd87ea41498190af82b0d78ead1bde83c929c743f1418c7adc5ee9dcf2",
+  "sha256": "998c8c2c69654c6e10b92a8b2fa6f01e2b5ecfea72b8c6360bacf08fb9f5ee82",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.28.3",
+      "title": "주문관리가 공급가(원가)를 더 잘 기억해요",
+      "items": [
+        "상품바꾸기 창에 새 상품 공급가를 적으면 같은 상품·같은 옵션 다음 주문에도 나와요. 비워 두면 새 링크에서 읽어 보고, 못 읽으면 이유를 알려 줘요.",
+        "이카운트(ERP)로 주문을 넣으면 주문서에 나온 금액(부가세 포함)에서 1개 공급가를 읽어 원가 칸에 넣어요.",
+        "원가 칸에 손으로 넣은 값은 읽은 값으로 바뀌지 않아요."
+      ]
+    },
+    {
+      "version": "2026.12.28.3",
+      "title": "유입수를 스토어분석에서 불러와요",
+      "items": [
+        "네이버가 유입 통계를 프로그램에 주던 길을 끝내서, 이제 통계 → 유입경로에서 스토어마다 불러오기를 누르면 스마트스토어센터 방문 리포트를 읽어 와요. 안 되면 그 화면의 '엑셀 만들기' 파일을 엑셀 넣기로 넣어도 돼요."
+      ]
+    },
     {
       "version": "2026.12.27.10",
       "title": "상품명 속 등록금지키워드가 빨간색으로 보여요",
@@ -144,27 +160,14 @@
         "특수문자는 넣어도 되고 안 넣어도 돼요. 아이디·이메일·전화번호가 들어간 비밀번호와 1234·password 같은 흔한 비밀번호는 쓸 수 없어요.",
         "다른 사이트에서 쓰는 비밀번호는 쓰지 마세요. 그 사이트에서 새어 나가면 여기도 위험해져요."
       ]
-    },
-    {
-      "version": "2026.12.24.2",
-      "title": "여러 상품 대표이미지 글씨를 한꺼번에 지워요",
-      "items": [
-        "상품을 2개 이상 체크하고 이미지바꾸기를 누른 뒤 대표이미지 글씨 지우기를 누르세요. 창이 닫히고 뒤에서 차례로 지워요. 진행은 아래 '작업상태'에 나와요.",
-        "홍보 글씨만 지우고 브랜드 로고·AI 배경·다른 이미지는 그대로예요. 글씨가 없는 상품은 건너뛰어요. 마음에 안 들면 그 상품의 이미지바꾸기 창에서 ↶ 되돌리기를 누르세요."
-      ]
-    },
-    {
-      "version": "2026.12.24.2",
-      "title": "업데이트 안내창이 다시 켜질 때까지 보여요",
-      "items": [
-        "업데이트가 몇 초 만에 끝나면 안내창이 안 보이던 것을 고쳤어요. 이제 새 버전으로 다시 켜질 때까지 안내창이 남아 있어요."
-      ]
     }
   ],
   "news_seen": [
     "#8ad2c66f00",
     "#66e4cb5570",
     "#f9c2b7ef08",
+    "#9bcf7ae18e",
+    "#0203b6697d",
     "#72ea5a7ec1",
     "#3b0cb9fb13",
     "#5edd94ecd5",
@@ -536,6 +539,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.28.3",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.28.3/MODUMODU-update.zip",
+        "sha256": "998c8c2c69654c6e10b92a8b2fa6f01e2b5ecfea72b8c6360bacf08fb9f5ee82",
+        "published_at": 1798411804,
+        "ready_at": 1798498204,
+        "files_sha256": "c60130bcbe00abae591daf3157463dd6e2632bd9e21e0951abc5d8152bd18fb2"
+      },
+      {
         "version": "2026.12.27.10",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.27.10/MODUMODU-update.zip",
         "sha256": "49db8bcd87ea41498190af82b0d78ead1bde83c929c743f1418c7adc5ee9dcf2",
@@ -554,7 +565,7 @@
     ]
   },
   "files_for": {
-    "version": "2026.12.27.10",
-    "sha256": "1a47df0071fb2ae6bedfe3a67c41520b90dc93c3afabe40f4a0e9e711e6d4c43"
+    "version": "2026.12.28.3",
+    "sha256": "c60130bcbe00abae591daf3157463dd6e2632bd9e21e0951abc5d8152bd18fb2"
   }
 }

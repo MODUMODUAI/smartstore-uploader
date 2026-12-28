@@ -1,12 +1,19 @@
 {
-  "version": "2026.12.28.6",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.28.6/MODUMODU-update.zip",
+  "version": "2026.12.28.7",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.28.7/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "05d80481871025d9f8f45225a3e34e41be9614a257d92f9391cbe9b467c6629e",
+  "sha256": "207724d427b0a1a9d152e829e84658145db4e45a04a624df36c04918ae533904",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.28.7",
+      "title": "무한미디어 상세 사진 주소를 한 번에 바꿔요",
+      "items": [
+        "무한미디어 사진 주소가 12월 31일부터 바뀌어요. 상품관리 → 찾아 바꾸기 → 이미지 주소 바꾸기에서 찾기를 누르면 옛 주소가 든 상품을 찾아요. 개수를 보고 눌러야 바뀌고, 되돌릴 수 있어요."
+      ]
+    },
     {
       "version": "2026.12.28.6",
       "title": "상품바꾸기로 바꾼 링크의 상품으로만 주문해요",
@@ -148,17 +155,10 @@
         "같은 상품·같은 옵션 주문에는 다음에도 그 원가가 나와요. 옆 공급처배송비 칸에 값이 나오면 마진에서 자동으로 빠지니 원가만 넣으세요. 그 칸이 비어 있으면 배송비는 빠지지 않은 마진이에요.",
         "상품관리에 원가가 있는 상품은 그 원가를 그대로 보여 주고, 고치기는 상품관리에서 해요. 손으로 넣은 원가는 통계·정산내역·네이버광고의 마진에도 함께 쓰여요."
       ]
-    },
-    {
-      "version": "2026.12.24.18",
-      "title": "클립·릴스·쇼츠·틱톡·스레드 화면에서 바로 상품을 골라요",
-      "items": [
-        "왼쪽 마케팅 글쓰기에서 네이버 클립·인스타 릴스·유튜브 쇼츠·틱톡·스레드를 열면 스토어별 등록 상품 목록이 나와요. 상품을 체크하고(한 번에 10개까지) AI 글 만들기를 누르세요. 상품명·모델명·판매자코드로 찾을 수도 있어요.",
-        "상품관리에서 체크하고 오면 그 상품이 처음부터 골라져 있어요."
-      ]
     }
   ],
   "news_seen": [
+    "#3c79130307",
     "#3c8cb12da1",
     "#d4d93952d6",
     "#08cd9eca03",
@@ -540,6 +540,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.28.7",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.28.7/MODUMODU-update.zip",
+        "sha256": "207724d427b0a1a9d152e829e84658145db4e45a04a624df36c04918ae533904",
+        "published_at": 1798438858,
+        "ready_at": 1798525258,
+        "files_sha256": "c529cec9cd5e5b037eba948e83172a24e0dfca01d1348a3f9d4e74825d66b968"
+      },
+      {
         "version": "2026.12.28.6",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.28.6/MODUMODU-update.zip",
         "sha256": "05d80481871025d9f8f45225a3e34e41be9614a257d92f9391cbe9b467c6629e",
@@ -582,7 +590,7 @@
     ]
   },
   "files_for": {
-    "version": "2026.12.28.6",
-    "sha256": "72c5a98ed7a0ebdb93a2a1487abcab06514045d4fa2fa77603d00884ad5d686e"
+    "version": "2026.12.28.7",
+    "sha256": "c529cec9cd5e5b037eba948e83172a24e0dfca01d1348a3f9d4e74825d66b968"
   }
 }

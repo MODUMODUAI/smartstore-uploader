@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.29.7",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.29.7/MODUMODU-update.zip",
+  "version": "2026.12.29.10",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.29.10/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "5513caadb137525f09470f2d63fdf52932cd249a094ef9c0b12ccfb627ba11e8",
+  "sha256": "12554fc7f6fe56398cfa8b5e7165906f8dee041a51850744f8ef0e923b076635",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
     {
@@ -547,12 +547,22 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.29.10",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.29.10/MODUMODU-update.zip",
+        "sha256": "12554fc7f6fe56398cfa8b5e7165906f8dee041a51850744f8ef0e923b076635",
+        "published_at": 1798541060,
+        "ready_at": 1798627460,
+        "files_sha256": "150216617c088ff4a43edc75a22b64876bbb894864094296d524d92945e02908"
+      },
+      {
         "version": "2026.12.29.7",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.29.7/MODUMODU-update.zip",
         "sha256": "5513caadb137525f09470f2d63fdf52932cd249a094ef9c0b12ccfb627ba11e8",
         "published_at": 1798527676,
         "ready_at": 1798614076,
-        "files_sha256": "f418f421a8602dfd9ae720f2a53fc628914a66e7ef019ca1382dc77bcff0ec52"
+        "files_sha256": "f418f421a8602dfd9ae720f2a53fc628914a66e7ef019ca1382dc77bcff0ec52",
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.29.7 오류 보고"
       },
       {
         "version": "2026.12.29.2",
@@ -589,7 +599,7 @@
     ]
   },
   "files_for": {
-    "version": "2026.12.29.7",
-    "sha256": "f418f421a8602dfd9ae720f2a53fc628914a66e7ef019ca1382dc77bcff0ec52"
+    "version": "2026.12.29.10",
+    "sha256": "150216617c088ff4a43edc75a22b64876bbb894864094296d524d92945e02908"
   }
 }

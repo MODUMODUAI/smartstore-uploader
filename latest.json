@@ -555,7 +555,9 @@
         "sha256": "f265a3f7ca97be5769e19ddec01eccf15b93837b0b12671819d3e6a6ea5a8b90",
         "published_at": 1798670301,
         "ready_at": 1798756701,
-        "files_sha256": "df9b01ef856434d75d0884acbeb5626df1213f35500f0aae0e36021ad0f0f089"
+        "files_sha256": "df9b01ef856434d75d0884acbeb5626df1213f35500f0aae0e36021ad0f0f089",
+        "blocked": true,
+        "auto_hold": "테스트용 2026.12.31.5 오류 보고"
       },
       {
         "version": "2026.12.30.10",

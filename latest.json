@@ -1,12 +1,21 @@
 {
-  "version": "2026.12.30.2",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.30.2/MODUMODU-update.zip",
+  "version": "2026.12.30.9",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.30.9/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "d11cd1f20a0c1499989a3167955eae4bb45deb27e0a80703fcf92d70d586cd2b",
+  "sha256": "dc1409bc0c0010fe4cca9556fca707fae4fa7d4fd65b5de7682b6216fa233173",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.30.9",
+      "title": "메일로 온 송장을 주문에 넣어요",
+      "items": [
+        "발송대기의 송장수집 옆 ▾ 를 누르고 메일 송장 가져오기를 고르면 내 메일함을 읽어, 공급처가 보낸 엑셀의 송장번호를 주문과 맞춰 보여 줘요. 맞는 줄을 체크하고 고른 송장 넣기를 누르세요. 이미 송장이 있는 주문은 바꾸지 않아요.",
+        "발주 메일을 보내는 주소는 그대로 읽고, 다른 주소로 받으면 받는 메일 추가로 넣어요. 메일 환경설정에서 IMAP 사용이 켜져 있어야 해요.",
+        "같은 ▾ 안의 송장자동 창에서 '내 메일로 온 송장도 넣기'를 켜면, 정한 시각마다 확실히 맞는 메일 송장도 넣고 스마트스토어로 보내요. 처음에는 꺼져 있어요."
+      ]
+    },
     {
       "version": "2026.12.30.2",
       "title": "테스트용·셀러용 알파에서도 블로그 글을 써요",
@@ -150,16 +159,10 @@
       "items": [
         "AI속성에서 Expecting ',' delimiter 오류로 끝나던 상품은 답을 바로잡아 읽어요. 그래도 안 되면 저절로 한 번 더 물어봐요."
       ]
-    },
-    {
-      "version": "2026.12.27.1",
-      "title": "상품명에 카테고리 이름을 넣어요",
-      "items": [
-        "AI상품명·AI원클릭 창에 1. 카테고리 기반이 다시 나와요. 카테고리 이름 넣기를 체크하면 카테고리 끝 이름을 상품명 맨 뒤에 한 번 넣어요."
-      ]
     }
   ],
   "news_seen": [
+    "#b599cb39c8",
     "#8d099c328e",
     "#8c992e8e2d",
     "#ee31fa32c4",
@@ -547,6 +550,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.30.9",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.30.9/MODUMODU-update.zip",
+        "sha256": "dc1409bc0c0010fe4cca9556fca707fae4fa7d4fd65b5de7682b6216fa233173",
+        "published_at": 1798629578,
+        "ready_at": 1798715978,
+        "files_sha256": "2d8a5dd9cd70616c0ba237809bd7ee947ff42ef2fde2d7f7782284f148342146"
+      },
+      {
         "version": "2026.12.30.2",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.30.2/MODUMODU-update.zip",
         "sha256": "d11cd1f20a0c1499989a3167955eae4bb45deb27e0a80703fcf92d70d586cd2b",
@@ -561,37 +572,11 @@
         "published_at": 1798541060,
         "ready_at": 1798627460,
         "files_sha256": "150216617c088ff4a43edc75a22b64876bbb894864094296d524d92945e02908"
-      },
-      {
-        "version": "2026.12.29.7",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.29.7/MODUMODU-update.zip",
-        "sha256": "5513caadb137525f09470f2d63fdf52932cd249a094ef9c0b12ccfb627ba11e8",
-        "published_at": 1798527676,
-        "ready_at": 1798614076,
-        "files_sha256": "f418f421a8602dfd9ae720f2a53fc628914a66e7ef019ca1382dc77bcff0ec52",
-        "blocked": true,
-        "auto_hold": "테스트용 2026.12.29.7 오류 보고"
-      },
-      {
-        "version": "2026.12.29.2",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.29.2/MODUMODU-update.zip",
-        "sha256": "50badf5cf88352cbea9703d97eed77f8b02dff8865109aef1cdeef62f5461fe6",
-        "published_at": 1798511485,
-        "ready_at": 1798597885,
-        "files_sha256": "0a6d6a469b02591da7d1d5b029acae7cda08f9e170cd717f6793937981b6cae4"
-      },
-      {
-        "version": "2026.12.29.1",
-        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.29.1/MODUMODU-update.zip",
-        "sha256": "cc59b14646ca352dcae9b7e2adaf36d7d8f1adb297e320d163cb4b86af313ab4",
-        "published_at": 1798490966,
-        "ready_at": 1798577366,
-        "files_sha256": "9d00ef06f069f8afbefbc1e30aa937f26c441fecaf3eaaebc9280d55d912e3b7"
       }
     ]
   },
   "files_for": {
-    "version": "2026.12.30.2",
-    "sha256": "c0204540d7c2c47550f02077674fa512ac8d3d632046ccd7d281e4190d1c1ff6"
+    "version": "2026.12.30.9",
+    "sha256": "2d8a5dd9cd70616c0ba237809bd7ee947ff42ef2fde2d7f7782284f148342146"
   }
 }

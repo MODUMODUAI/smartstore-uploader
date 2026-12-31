@@ -1,12 +1,20 @@
 {
-  "version": "2026.12.31.5",
-  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.31.5/MODUMODU-update.zip",
+  "version": "2026.12.31.8",
+  "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.31.8/MODUMODU-update.zip",
   "mirrors": [
     "https://github.com/MODUMODUAI/smartstore-uploader/releases/latest/download/MODUMODU-update.zip"
   ],
-  "sha256": "f265a3f7ca97be5769e19ddec01eccf15b93837b0b12671819d3e6a6ea5a8b90",
+  "sha256": "890d7339263d683c1fbe85b94931856e31ae8a29d490fa008275909b3785ff42",
   "notes": "모두모두AI를 더 좋게 고쳤습니다.",
   "changes": [
+    {
+      "version": "2026.12.31.8",
+      "title": "공급처 상품을 공식 API로 읽어요",
+      "items": [
+        "공급처에 저장한 내 공급처 아이디로 담기·상세페이지·품절 확인을 여러 개씩 한 번에 읽어요. 목록 보기와 정보업데이트는 예전과 같아요.",
+        "'공식 API 거절됨'이 보이면 공급처 위쪽 공급처 API 메뉴에서 판매사 API 이용 신청을 확인하세요."
+      ]
+    },
     {
       "version": "2026.12.30.9",
       "title": "메일로 온 송장을 주문에 넣어요",
@@ -152,16 +160,10 @@
       "items": [
         "AI원클릭·AI속성·AI태그·AI카테고리가 끝나면 안 된 상품만 상품표 맨 위에 모여요. 빨간 표시에 마우스를 올리면 이유가 나와요. 직접 고친 뒤 풀기를 누르면 원래 자리로 돌아가요."
       ]
-    },
-    {
-      "version": "2026.12.27.1",
-      "title": "AI 답이 깨져 속성이 안 들어가던 것을 고쳤어요",
-      "items": [
-        "AI속성에서 Expecting ',' delimiter 오류로 끝나던 상품은 답을 바로잡아 읽어요. 그래도 안 되면 저절로 한 번 더 물어봐요."
-      ]
     }
   ],
   "news_seen": [
+    "#106329f645",
     "#b599cb39c8",
     "#8d099c328e",
     "#8c992e8e2d",
@@ -550,6 +552,14 @@
     "delay_hours": 24,
     "versions": [
       {
+        "version": "2026.12.31.8",
+        "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.31.8/MODUMODU-update.zip",
+        "sha256": "890d7339263d683c1fbe85b94931856e31ae8a29d490fa008275909b3785ff42",
+        "published_at": 1798684716,
+        "ready_at": 1798771116,
+        "files_sha256": "c98fbcd751744d3624eacd3e373a5373c91f695003dbdaf2e6eabcf4c908c395"
+      },
+      {
         "version": "2026.12.31.5",
         "url": "https://github.com/MODUMODUAI/smartstore-uploader/releases/download/v2026.12.31.5/MODUMODU-update.zip",
         "sha256": "f265a3f7ca97be5769e19ddec01eccf15b93837b0b12671819d3e6a6ea5a8b90",
@@ -586,7 +596,7 @@
     ]
   },
   "files_for": {
-    "version": "2026.12.31.5",
-    "sha256": "df9b01ef856434d75d0884acbeb5626df1213f35500f0aae0e36021ad0f0f089"
+    "version": "2026.12.31.8",
+    "sha256": "c98fbcd751744d3624eacd3e373a5373c91f695003dbdaf2e6eabcf4c908c395"
   }
 }
